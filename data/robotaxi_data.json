@@ -1,26 +1,103 @@
 {
-  "syncedAt": "2026-12-05T02:41:13.254Z",
+  "syncedAt": "2026-12-05T03:28:43.826Z",
   "metrics": {
-    "texas_dmv_model_y": {
-      "key": "texas_dmv_model_y",
-      "value": 462,
+    "san_antonio_unsupervised": {
+      "key": "san_antonio_unsupervised",
+      "value": 66,
       "unit": "대",
-      "date": "2026-10-22",
-      "note": "TxDMV Tesla Robotaxi, LLC 등록 VIN 차종별 직접 집계. 10/9 420대 대비 +42(+10.0%). Cybercab 349대와 합산 시 Texas 등록 총 811대. 실제 운행 대수 아님. 2026-10-22 확인."
+      "date": "2026-12-05",
+      "note": "현재 서비스 중 · 11/9 출시 · robotaxitracker.com 12/5"
     },
-    "texas_dmv_cybercab": {
-      "key": "texas_dmv_cybercab",
-      "value": 349,
+    "houston_unsupervised": {
+      "key": "houston_unsupervised",
+      "value": 160,
       "unit": "대",
-      "date": "2026-10-22",
-      "note": "TxDMV 등록 VIN 차종별 직접 집계. 10/9 319대 대비 +30(+9.4%); 등록 합계 811대 중 43.0%. 실제 상업 운행·생산량 아님. 2026-10-22 확인."
+      "date": "2026-12-05",
+      "note": "현재 서비스 중 · 10/22 33대 · robotaxitracker.com 12/5"
     },
     "texas_dmv_registered": {
       "key": "texas_dmv_registered",
-      "value": 811,
+      "value": 1958,
       "unit": "대",
-      "date": "2026-10-22",
-      "note": "TxDMV Tesla Robotaxi, LLC 차량 목록 811개 고유 VIN 직접 집계(2026-10-22): Model Y 462 + Cybercab 349. 10/9 739대 대비 +72(+9.7%). 등록 대수이며 실제 운행·30일 활성·트래커 전체와 별도. 출처: https://txmccs.txdmv.gov/truckstop/companies/81edcff1-8a6e-4ed0-be1f-60668515e223/automated-motor-vehicles"
+      "date": "2026-12-05",
+      "note": "TxDMV Tesla Robotaxi, LLC 차량 목록 1,958개 고유 VIN 직접 집계(2026-12-05): Model Y 734 + Cybercab 1,224. 10/22 811대 대비 +1,147(+141%). 등록 대수이며 실제 운행·30일 활성·트래커 전체와 별도. 출처: https://txmccs.txdmv.gov/truckstop/companies/81edcff1-8a6e-4ed0-be1f-60668515e223/automated-motor-vehicles"
+    },
+    "tampa_unsupervised": {
+      "key": "tampa_unsupervised",
+      "value": 28,
+      "unit": "대",
+      "date": "2026-12-05",
+      "note": "현재 서비스 중 · 10/22 22대 · robotaxitracker.com 12/5"
+    },
+    "texas_dmv_model_y": {
+      "key": "texas_dmv_model_y",
+      "value": 734,
+      "unit": "대",
+      "date": "2026-12-05",
+      "note": "TxDMV 등록 VIN 차종별 직접 집계(VIN 7SAYGD). 10/22 462대 대비 +272(+58.9%). 실제 운행 대수 아님. 2026-12-05 확인."
+    },
+    "dallas_unsupervised": {
+      "key": "dallas_unsupervised",
+      "value": 261,
+      "unit": "대",
+      "date": "2026-12-05",
+      "note": "현재 서비스 중 · 10/22 72대 · robotaxitracker.com 12/5"
+    },
+    "miami_unsupervised": {
+      "key": "miami_unsupervised",
+      "value": 19,
+      "unit": "대",
+      "date": "2026-12-05",
+      "note": "현재 서비스 중 · 10/22 5대 · robotaxitracker.com 12/5"
+    },
+    "texas_dmv_cybercab": {
+      "key": "texas_dmv_cybercab",
+      "value": 1224,
+      "unit": "대",
+      "date": "2026-12-05",
+      "note": "TxDMV 등록 VIN 차종별 직접 집계(VIN 5YJAJE). 10/22 349대 대비 +875(3.5배); 등록 합계 1,958대 중 62.5%. 실제 상업 운행·생산량 아님. 2026-12-05 확인."
+    },
+    "fort_worth_unsupervised": {
+      "key": "fort_worth_unsupervised",
+      "value": 55,
+      "unit": "대",
+      "date": "2026-12-05",
+      "note": "현재 서비스 중 · 11/2 출시 · robotaxitracker.com 12/5"
+    },
+    "orlando_unsupervised": {
+      "key": "orlando_unsupervised",
+      "value": 13,
+      "unit": "대",
+      "date": "2026-12-05",
+      "note": "현재 서비스 중 · 10/22 5대 · robotaxitracker.com 12/5"
+    },
+    "daily_miles": {
+      "key": "daily_miles",
+      "value": 46.1,
+      "unit": "M",
+      "date": "2026-12-05",
+      "note": "마일/일 (공식 카운터 증가 속도 실측 534/초, 20초 표본, 12/5) · 10/22 34.9M(404/초) · 구독 약 1.7M(12/3 주총 CEO 발언, 3Q26 말 1.74M)"
+    },
+    "cum_miles": {
+      "key": "cum_miles",
+      "value": 18.47,
+      "unit": "B",
+      "date": "2026-12-05",
+      "note": "공식 tesla.com/fsd/safety 직접 확인 (12/5) · 18,467,561,662마일 · 도심 7.36B · 10/22 15.79B (44일간 +2.68B, 일평균 약 61M으로 실측 속도 46M/일보다 큼)"
+    },
+    "austin_unsupervised": {
+      "key": "austin_unsupervised",
+      "value": 810,
+      "unit": "대",
+      "date": "2026-12-05",
+      "note": "현재 서비스 중 · Model Y 251 + Cybercab 559 · 도로 목격 686 + DMV 등록만 124 · 30일 활성 추정 약 860 · 서비스 지역 690 sq mi · 10/22 367대 · robotaxitracker.com 12/5"
+    },
+    "total_unsupervised": {
+      "key": "total_unsupervised",
+      "value": 1412,
+      "unit": "대",
+      "date": "2026-12-05",
+      "note": "현재 서비스 중 무감독(전 9개 도시) · 도로 목격 1,090 + DMV 등록만 322(트래커가 DMV 등록만 된 차량을 포함하도록 집계 변경) · Model Y 769 + Cybercab 643 · 30일 +293 · 10/22 511대 · Tesla 공식 무감독 누적 3.11M마일(10/18까지, 실시간 추정 카운터 10.70M) · robotaxitracker.com·tesla.com/robotaxi/safety 12/5"
     },
     "total_registered": {
       "key": "total_registered",
@@ -28,69 +105,6 @@
       "unit": "대",
       "date": "2026-10-22",
       "note": "트래커 전체 차량(무감독 511 + 감독 Bay Area 747) · 서비스 이탈 48 포함 tracked all-time 1,306 · 9/20 1,010(무감독 309 + 감독 701)과 같은 산식 · 10/22"
-    },
-    "orlando_unsupervised": {
-      "key": "orlando_unsupervised",
-      "value": 5,
-      "unit": "대",
-      "date": "2026-10-22",
-      "note": "현재 서비스 중 · 9/20 3대 · robotaxitracker.com 10/22"
-    },
-    "tampa_unsupervised": {
-      "key": "tampa_unsupervised",
-      "value": 22,
-      "unit": "대",
-      "date": "2026-10-22",
-      "note": "현재 서비스 중 · 9/20 14대 · robotaxitracker.com 10/22"
-    },
-    "miami_unsupervised": {
-      "key": "miami_unsupervised",
-      "value": 5,
-      "unit": "대",
-      "date": "2026-10-22",
-      "note": "현재 서비스 중 · 9/20 4대 · robotaxitracker.com 10/22"
-    },
-    "dallas_unsupervised": {
-      "key": "dallas_unsupervised",
-      "value": 72,
-      "unit": "대",
-      "date": "2026-10-22",
-      "note": "현재 서비스 중 · 9/20 51대 · robotaxitracker.com 10/22"
-    },
-    "houston_unsupervised": {
-      "key": "houston_unsupervised",
-      "value": 33,
-      "unit": "대",
-      "date": "2026-10-22",
-      "note": "현재 서비스 중 · 9/20 32대 · robotaxitracker.com 10/22"
-    },
-    "austin_unsupervised": {
-      "key": "austin_unsupervised",
-      "value": 367,
-      "unit": "대",
-      "date": "2026-10-22",
-      "note": "현재 서비스 중 · Model Y 177 + Cybercab 190 · Austin tracked all-time 415 · 서비스 이탈 48 · 9/20 198대 · robotaxitracker.com 10/22"
-    },
-    "total_unsupervised": {
-      "key": "total_unsupervised",
-      "value": 511,
-      "unit": "대",
-      "date": "2026-10-22",
-      "note": "현재 서비스 중 무감독(전 도시) · 30일 +187 · 9/20 309대 · Tesla 공식 무감독 누적 3.11M마일(10/18까지) · robotaxitracker.com·tesla.com/robotaxi/safety 10/22"
-    },
-    "daily_miles": {
-      "key": "daily_miles",
-      "value": 34.9,
-      "unit": "M",
-      "date": "2026-10-22",
-      "note": "마일/일 (공식 카운터 증가 속도 실측 404/초, 10/22) · 9/20→10/22 누적 증가분 1.10B, 일평균 약 34~35M과 부합 · 도심 14.4M/일 · 구독 1.74M(3Q26 말)"
-    },
-    "cum_miles": {
-      "key": "cum_miles",
-      "value": 15.79,
-      "unit": "B",
-      "date": "2026-10-22",
-      "note": "공식 tesla.com/fsd/safety 직접 확인 (10/22) · 15,787,883,298마일 · 도심 6.16B · 9/20 14.69B"
     },
     "subscribers": {
       "key": "subscribers",
@@ -136,128 +150,10 @@
     }
   },
   "history": {
-    "texas_dmv_model_y": [
+    "san_antonio_unsupervised": [
       {
-        "date": "2026-10-09",
-        "value": 420
-      },
-      {
-        "date": "2026-10-22",
-        "value": 462
-      }
-    ],
-    "texas_dmv_cybercab": [
-      {
-        "date": "2026-10-09",
-        "value": 319
-      },
-      {
-        "date": "2026-10-22",
-        "value": 349
-      }
-    ],
-    "texas_dmv_registered": [
-      {
-        "date": "2026-09-04",
-        "value": 420
-      },
-      {
-        "date": "2026-09-20",
-        "value": 448
-      },
-      {
-        "date": "2026-10-09",
-        "value": 739
-      },
-      {
-        "date": "2026-10-22",
-        "value": 811
-      }
-    ],
-    "total_registered": [
-      {
-        "date": "2026-06-08",
-        "value": 719
-      },
-      {
-        "date": "2026-07-20",
-        "value": 770
-      },
-      {
-        "date": "2026-09-04",
-        "value": 940
-      },
-      {
-        "date": "2026-09-20",
-        "value": 1010
-      },
-      {
-        "date": "2026-10-22",
-        "value": 1258
-      }
-    ],
-    "orlando_unsupervised": [
-      {
-        "date": "2026-09-04",
-        "value": 3
-      },
-      {
-        "date": "2026-09-20",
-        "value": 3
-      },
-      {
-        "date": "2026-10-22",
-        "value": 5
-      }
-    ],
-    "tampa_unsupervised": [
-      {
-        "date": "2026-09-04",
-        "value": 11
-      },
-      {
-        "date": "2026-09-20",
-        "value": 14
-      },
-      {
-        "date": "2026-10-22",
-        "value": 22
-      }
-    ],
-    "miami_unsupervised": [
-      {
-        "date": "2026-09-04",
-        "value": 3
-      },
-      {
-        "date": "2026-09-20",
-        "value": 4
-      },
-      {
-        "date": "2026-10-22",
-        "value": 5
-      }
-    ],
-    "dallas_unsupervised": [
-      {
-        "date": "2026-05-13",
-        "value": 5
-      },
-      {
-        "date": "2026-07-20",
-        "value": 5
-      },
-      {
-        "date": "2026-09-04",
-        "value": 39
-      },
-      {
-        "date": "2026-09-20",
-        "value": 51
-      },
-      {
-        "date": "2026-10-22",
-        "value": 72
+        "date": "2026-12-05",
+        "value": 66
       }
     ],
     "houston_unsupervised": [
@@ -280,58 +176,146 @@
       {
         "date": "2026-10-22",
         "value": 33
+      },
+      {
+        "date": "2026-12-05",
+        "value": 160
       }
     ],
-    "austin_unsupervised": [
-      {
-        "date": "2026-05-13",
-        "value": 27
-      },
-      {
-        "date": "2026-06-08",
-        "value": 28
-      },
-      {
-        "date": "2026-07-20",
-        "value": 28
-      },
+    "texas_dmv_registered": [
       {
         "date": "2026-09-04",
-        "value": 119
+        "value": 420
       },
       {
         "date": "2026-09-20",
-        "value": 198
+        "value": 448
+      },
+      {
+        "date": "2026-10-09",
+        "value": 739
       },
       {
         "date": "2026-10-22",
-        "value": 367
+        "value": 811
+      },
+      {
+        "date": "2026-12-05",
+        "value": 1958
       }
     ],
-    "total_unsupervised": [
-      {
-        "date": "2026-05-13",
-        "value": 39
-      },
-      {
-        "date": "2026-06-08",
-        "value": 39
-      },
-      {
-        "date": "2026-07-20",
-        "value": 39
-      },
+    "tampa_unsupervised": [
       {
         "date": "2026-09-04",
-        "value": 214
+        "value": 11
       },
       {
         "date": "2026-09-20",
-        "value": 309
+        "value": 14
       },
       {
         "date": "2026-10-22",
-        "value": 511
+        "value": 22
+      },
+      {
+        "date": "2026-12-05",
+        "value": 28
+      }
+    ],
+    "texas_dmv_model_y": [
+      {
+        "date": "2026-10-09",
+        "value": 420
+      },
+      {
+        "date": "2026-10-22",
+        "value": 462
+      },
+      {
+        "date": "2026-12-05",
+        "value": 734
+      }
+    ],
+    "dallas_unsupervised": [
+      {
+        "date": "2026-05-13",
+        "value": 5
+      },
+      {
+        "date": "2026-07-20",
+        "value": 5
+      },
+      {
+        "date": "2026-09-04",
+        "value": 39
+      },
+      {
+        "date": "2026-09-20",
+        "value": 51
+      },
+      {
+        "date": "2026-10-22",
+        "value": 72
+      },
+      {
+        "date": "2026-12-05",
+        "value": 261
+      }
+    ],
+    "miami_unsupervised": [
+      {
+        "date": "2026-09-04",
+        "value": 3
+      },
+      {
+        "date": "2026-09-20",
+        "value": 4
+      },
+      {
+        "date": "2026-10-22",
+        "value": 5
+      },
+      {
+        "date": "2026-12-05",
+        "value": 19
+      }
+    ],
+    "texas_dmv_cybercab": [
+      {
+        "date": "2026-10-09",
+        "value": 319
+      },
+      {
+        "date": "2026-10-22",
+        "value": 349
+      },
+      {
+        "date": "2026-12-05",
+        "value": 1224
+      }
+    ],
+    "fort_worth_unsupervised": [
+      {
+        "date": "2026-12-05",
+        "value": 55
+      }
+    ],
+    "orlando_unsupervised": [
+      {
+        "date": "2026-09-04",
+        "value": 3
+      },
+      {
+        "date": "2026-09-20",
+        "value": 3
+      },
+      {
+        "date": "2026-10-22",
+        "value": 5
+      },
+      {
+        "date": "2026-12-05",
+        "value": 13
       }
     ],
     "daily_miles": [
@@ -346,6 +330,10 @@
       {
         "date": "2026-10-22",
         "value": 34.9
+      },
+      {
+        "date": "2026-12-05",
+        "value": 46.1
       }
     ],
     "cum_miles": [
@@ -372,6 +360,92 @@
       {
         "date": "2026-10-22",
         "value": 15.79
+      },
+      {
+        "date": "2026-12-05",
+        "value": 18.47
+      }
+    ],
+    "austin_unsupervised": [
+      {
+        "date": "2026-05-13",
+        "value": 27
+      },
+      {
+        "date": "2026-06-08",
+        "value": 28
+      },
+      {
+        "date": "2026-07-20",
+        "value": 28
+      },
+      {
+        "date": "2026-09-04",
+        "value": 119
+      },
+      {
+        "date": "2026-09-20",
+        "value": 198
+      },
+      {
+        "date": "2026-10-22",
+        "value": 367
+      },
+      {
+        "date": "2026-12-05",
+        "value": 810
+      }
+    ],
+    "total_unsupervised": [
+      {
+        "date": "2026-05-13",
+        "value": 39
+      },
+      {
+        "date": "2026-06-08",
+        "value": 39
+      },
+      {
+        "date": "2026-07-20",
+        "value": 39
+      },
+      {
+        "date": "2026-09-04",
+        "value": 214
+      },
+      {
+        "date": "2026-09-20",
+        "value": 309
+      },
+      {
+        "date": "2026-10-22",
+        "value": 511
+      },
+      {
+        "date": "2026-12-05",
+        "value": 1412
+      }
+    ],
+    "total_registered": [
+      {
+        "date": "2026-06-08",
+        "value": 719
+      },
+      {
+        "date": "2026-07-20",
+        "value": 770
+      },
+      {
+        "date": "2026-09-04",
+        "value": 940
+      },
+      {
+        "date": "2026-09-20",
+        "value": 1010
+      },
+      {
+        "date": "2026-10-22",
+        "value": 1258
       }
     ],
     "subscribers": [
@@ -753,6 +827,42 @@
       "desc": "무감독 플릿 511대(9/20 309대) — Austin 367(Model Y 177 + Cybercab 190)·Dallas 72·Houston 33·Tampa 22·Miami 5·Orlando 5 · TX DMV 등록 811대(Model Y 462 + Cybercab 349, 고유 VIN 직접 집계) · Tesla 공식 무감독 누적 3.11M마일(10/18까지: Austin 2.12M·Dallas 0.61M·Houston 0.23M·Orlando 61K·Tampa 53K·Miami 46K) · 출시 예정 Las Vegas·Jacksonville·Phoenix·San Antonio · FSD 누적 15.79B마일 (출처: robotaxitracker.com·tesla.com/robotaxi/safety·tesla.com/fsd/safety·Texas DMV)",
       "category": "fleet",
       "priority": "high"
+    },
+    {
+      "date": "26.11",
+      "desc": "8개 도시(Austin·Dallas·Houston·San Antonio·Fort Worth·Miami·Tampa·Orlando) 전부 24시간·연중무휴 운행 전환 — 3Q26 컨콜의 연내 24시간 운행 목표 달성 (출처: eletric-vehicles.com 2026-11)",
+      "category": "fleet",
+      "priority": "high"
+    },
+    {
+      "date": "26.11.02",
+      "desc": "Fort Worth 무감독 로보택시 출시 — 텍사스 4번째 도시, 서비스 지역 약 143 sq mi (출처: Austin American-Statesman·Tesla Oracle 2026-11)",
+      "category": "fleet",
+      "priority": "normal"
+    },
+    {
+      "date": "26.11.09",
+      "desc": "San Antonio 무감독 로보택시 출시 — 전체 8번째·텍사스 5번째 도시, 첫날 서비스 지역 약 274~275 sq mi(역대 최대), 05시 운행 개시 · 공항은 지오펜스 안이지만 승하차 미제공 · 같은 날 Austin 서비스 지역 확대(트래커 12/5 기준 690 sq mi) (출처: Teslarati·Tesla Oracle·TeslaNorth 2026-11-09)",
+      "category": "fleet",
+      "priority": "high"
+    },
+    {
+      "date": "26.12.02",
+      "desc": "FSD v15.0.2(소프트웨어 2026.38.6.12) 릴리스 노트 공개 — Reality View 시각화, Bike Rack Mode, Map Mode의 FSD 시각화 숨김 옵션 등 · 적용 하드웨어·국가 범위는 미공개 (출처: Tesla 릴리스 노트, Not a Tesla App 수록)",
+      "category": "fsd",
+      "priority": "high"
+    },
+    {
+      "date": "26.12.03",
+      "desc": "2026 주주총회(Giga Texas): 소비자용 Cybercab 이달 소량 판매(초청제, $29,990 + 월 $299 운행료, 서면 허가 없이 호출 영업 불가, Texas 로보택시 서비스 지역 안에서만 운행) · 다음 도시 Las Vegas·Jacksonville·Phoenix(일정 미공개) · FSD 고객 약 170만 명 · EU 전역·중국 FSD 승인 이달 중 희망(CEO 발언, 미승인 · EU 표결 12/15 보도) (출처: TeslaNorth 주총 발언록·CnEVPost 2026-12-04)",
+      "category": "fleet",
+      "priority": "high"
+    },
+    {
+      "date": "26.12.05",
+      "desc": "무감독 플릿 1,412대(10/22 511대, 트래커가 DMV 등록만 된 322대를 포함하도록 집계 변경 · 도로 목격 1,090대) — Austin 810(Cybercab 559)·Dallas 261·Houston 160·San Antonio 66·Fort Worth 55·Tampa 28·Miami 19·Orlando 13 · TX DMV 등록 1,958대(Model Y 734 + Cybercab 1,224, 고유 VIN 직접 집계) · FSD 누적 18.47B마일(도심 7.36B), 일 약 46M마일 (출처: robotaxitracker.com·tesla.com/fsd/safety·Texas DMV 2026-12-05)",
+      "category": "fleet",
+      "priority": "normal"
     }
   ]
 }
