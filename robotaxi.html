@@ -446,9 +446,9 @@
       document.getElementById('tx-model-y').textContent=modelY.value.toLocaleString('ko-KR')+'대';
       document.getElementById('tx-cybercab-share').textContent=(cab.value/tx.value*100).toFixed(1)+'%';
       const signed=n=>(n>0?'+':'')+n;
-      document.getElementById('tx-model-y-change').textContent='10/9 420대 대비 '+signed(modelY.value-420)+' · '+signed(((modelY.value/420-1)*100).toFixed(1))+'%';
-      document.getElementById('tx-cybercab-change').textContent='10/9 319대 대비 '+signed(cab.value-319)+' · '+signed(((cab.value/319-1)*100).toFixed(1))+'%';
-      document.getElementById('tx-total-change').textContent='10/9 739대 대비 '+signed(tx.value-739)+' · '+signed(((tx.value/739-1)*100).toFixed(1))+'%';
+      document.getElementById('tx-model-y-change').textContent='10/22 462대 대비 '+signed(modelY.value-462)+' · '+signed(((modelY.value/462-1)*100).toFixed(1))+'%';
+      document.getElementById('tx-cybercab-change').textContent='10/22 349대 대비 '+signed(cab.value-349)+' · '+signed(((cab.value/349-1)*100).toFixed(1))+'%';
+      document.getElementById('tx-total-change').textContent='10/22 811대 대비 '+signed(tx.value-811)+' · '+signed(((tx.value/811-1)*100).toFixed(1))+'%';
       document.getElementById('tx-share-note').textContent=cab.value+' ÷ '+tx.value+' · TX 등록 기준';
       document.getElementById('tx-registration-date').textContent=formatDate(tx.date);
       if(tx.note)document.getElementById('tx-registration-note').textContent=tx.note.split('출처: ')[0].trim();
