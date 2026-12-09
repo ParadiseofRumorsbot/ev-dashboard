@@ -1,23 +1,90 @@
 {
-  "syncedAt": "2026-12-09T05:07:34.977Z",
-  "latestDate": "2026-12-05",
-  "count": 63,
+  "syncedAt": "2026-12-09T08:08:59.608Z",
+  "latestDate": "2026-12-09",
+  "count": 69,
   "this_week": [
     {
-      "title": "Tesla 무감독 1,412대 · 8개 도시 24시간 · TX 등록 1,958대",
-      "category": "FSD",
-      "icon": "🚕",
-      "body": "무감독 현재 서비스 중 1,412대(10/22 511대, 트래커가 DMV 등록만 된 322대를 포함하도록 집계 변경 · 도로 목격 1,090대): Austin 810(Cybercab 559)·Dallas 261·Houston 160·San Antonio 66·Fort Worth 55·Tampa 28·Miami 19·Orlando 13. 11월 Fort Worth(11/2)·San Antonio(11/9) 출시, 8개 도시 전부 24시간 운행. TX DMV 등록 1,958대(Model Y 734 + Cybercab 1,224, 10/22 811대). 12/3 주총: 소비자용 Cybercab 소량 판매($29,990), 다음 도시 Las Vegas·Jacksonville·Phoenix, EU·중국 FSD 승인은 이달 희망(미승인). FSD v15.0.2 릴리스 노트(12/2). FSD 누적 18.47B마일(도심 7.36B), 일 약 46M마일. 출처: robotaxitracker.com·tesla.com/fsd/safety·Texas DMV(2026-12-05)·Tesla 릴리스 노트",
+      "title": "글로벌 EV 1~10월 1,840.6만대(+6.9%) · 10월 +7.3%",
+      "category": "유럽",
+      "icon": "🌍",
+      "body": "1~10월 글로벌 EV(BEV+PHEV) 1,840.6만대(+6.9%), 10월 217.9만대(+7.3%), BEV 비중 72.8%. 중국 997.5만(-8.6%) · 유럽 447.9만(+32.9%) · 북미 124.8만(-21.7%, 미국 -28.2%) · 아시아(중국 제외) 183.4만(+82.4%) · 기타 87.0만(+155.5%). 북미 10월 +26.6%는 2025년 10월 세액공제 종료 직후 급감의 기저 효과. 출처: SNE Research(2026.12.03)",
+      "color": "teal",
+      "section": "this_week",
+      "targets": [
+        "index"
+      ],
+      "date": "2026-12-09",
+      "order": 1
+    },
+    {
+      "title": "EV 배터리 1~10월 1,142.4GWh(+21.4%) · 한국 3사 12.0%",
+      "category": "Cell",
+      "icon": "🔋",
+      "body": "CATL 438.7GWh(38.4%) · BYD 178.2GWh(15.6%) · LGES 89.1GWh(7.8%, +0.9%) · SK온 31.3GWh(2.7%, -16.9%), 삼성SDI는 상위 10위 밖. 한국 3사 12.0%(-4.0%p), 중국계 7사 73.6%, LFP 비중 58.8%. 중국 제외 시장 488.3GWh(+28.4%) 중 국내 3사 25.5%. 출처: SNE Research(2026.12.02·12.04)",
+      "color": "yellow",
+      "section": "this_week",
+      "targets": [
+        "index"
+      ],
+      "date": "2026-12-09",
+      "order": 2
+    },
+    {
+      "title": "북미 ESS 1~3Q 122.3GWh · LGES+SDI 점유율 20.9%",
+      "category": "ESS",
+      "icon": "⚡",
+      "body": "북미 ESS 출하 122.3GWh(+71%): CATL 37.0% · Hithium 20.2GWh · LGES 15.0% · 삼성SDI 5.8%, LGES+SDI 합산 13.4%→20.9%(SNE Research). 미국 2Q26 설치는 Wood Mackenzie·ACP 18.9GWh, SEIA·Benchmark 20.2GWh로 집계 계열이 다름(둘 다 분기 최대). BNEF 글로벌 신규 설치 전망 2026 535GWh(+74%) · 2027 638GWh로 상향.",
+      "color": "blue",
+      "section": "this_week",
+      "targets": [
+        "index"
+      ],
+      "date": "2026-12-09",
+      "order": 3
+    },
+    {
+      "title": "탈중국 일정: EO 14421 12/24 · 중국 수출환급 폐지 1월 · NDAA 2027.10",
+      "category": "미국",
+      "icon": "🏛️",
+      "body": "EO 14421(2026.8.26): 계통(69kV 이상) 적대국 장비 거래 금지 규정 기한 12/24, 미국산 우선 조달 권고 2027.2.22, 대상 장비에 BESS·UPS 명시(연방관보). 중국 배터리 수출 증치세 환급 2027년 1월 폐지 예정, 리튬배터리·흑연 음극재 수출 통제 유예 2027.1.10까지. 미 국방부 CATL·BYD 등 6사 배터리 조달 금지 2027.10.1(FY2024 NDAA 제154조). EU 배터리 여권 2027.2.18·공급망 실사 2027.8.18, IAA 의회 표결 12월.",
+      "color": "purple",
+      "section": "this_week",
+      "targets": [
+        "index"
+      ],
+      "date": "2026-12-09",
+      "order": 4
+    },
+    {
+      "title": "Tesla 1~10월 143.2만대(+10.7%) · 중국 -15% · 유럽 +36%",
+      "category": "미국",
+      "icon": "🚗",
+      "body": "1~10월 Tesla 인도 143.2만대(+10.7%, 글로벌 3위): 중국 -15.0%, 유럽 +36.1%, 아시아(중국 제외) +74.2%, 북미 +2.6%. 같은 기간 BYD 303.1만대(-10.9%), 중국 내 -31.1%·유럽 +80.7%. 로보택시 지표는 12/5 갱신분(무감독 1,412대 · TX DMV 1,958대 · FSD 누적 18.47B마일) 그대로. 출처: SNE Research(2026.12.03)",
       "color": "red",
       "section": "this_week",
       "targets": [
         "both"
       ],
-      "date": "2026-12-05",
-      "order": 1
+      "date": "2026-12-09",
+      "order": 5
     }
   ],
   "update_log": [
+    {
+      "title": "EV 판매·배터리 트래커 10월 갱신 · ESS·정책 카드 추가",
+      "category": "Battery",
+      "icon": "📊",
+      "body": "EV 판매 탭의 글로벌 EV 판매 카드·배터리 트래커를 7월에서 10월(SNE Research)로 갱신하고 EU 타임라인에 IAA 표결·배터리 여권·실사 일정을 추가. Battery Scenario에 SEIA 계열 2Q26 20.2GWh, 북미 ESS 점유율, ESS 전망 2026.11 상향분, 탈중국 정책 일정(EO 14421·NDAA) 추가. 배터리 맵에 수요 시나리오 외부 전망 대조 각주(값 변경 없음), 기술 탭에 전고체·소듐·BBU 셀 일정 패널 추가.",
+      "color": "blue",
+      "section": "update_log",
+      "targets": [
+        "both"
+      ],
+      "date": "2026-12-09",
+      "order": 1
+    }
+  ],
+  "archive": [
     {
       "title": "로보택시 탭 갱신 — FSD 18.47B·무감독 1,412대·TX DMV 1,958대",
       "category": "FSD",
@@ -30,9 +97,20 @@
       ],
       "date": "2026-12-05",
       "order": 1
-    }
-  ],
-  "archive": [
+    },
+    {
+      "title": "Tesla 무감독 1,412대 · 8개 도시 24시간 · TX 등록 1,958대",
+      "category": "FSD",
+      "icon": "🚕",
+      "body": "무감독 현재 서비스 중 1,412대(10/22 511대, 트래커가 DMV 등록만 된 322대를 포함하도록 집계 변경 · 도로 목격 1,090대): Austin 810(Cybercab 559)·Dallas 261·Houston 160·San Antonio 66·Fort Worth 55·Tampa 28·Miami 19·Orlando 13. 11월 Fort Worth(11/2)·San Antonio(11/9) 출시, 8개 도시 전부 24시간 운행. TX DMV 등록 1,958대(Model Y 734 + Cybercab 1,224, 10/22 811대). 12/3 주총: 소비자용 Cybercab 소량 판매($29,990), 다음 도시 Las Vegas·Jacksonville·Phoenix, EU·중국 FSD 승인은 이달 희망(미승인). FSD v15.0.2 릴리스 노트(12/2). FSD 누적 18.47B마일(도심 7.36B), 일 약 46M마일. 출처: robotaxitracker.com·tesla.com/fsd/safety·Texas DMV(2026-12-05)·Tesla 릴리스 노트",
+      "color": "red",
+      "section": "this_week",
+      "targets": [
+        "both"
+      ],
+      "date": "2026-12-05",
+      "order": 1
+    },
     {
       "title": "로보택시 탭 갱신 — FSD 15.79B·무감독 511대·TX DMV 811대",
       "category": "FSD",
