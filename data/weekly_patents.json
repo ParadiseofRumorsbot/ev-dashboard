@@ -1,80 +1,110 @@
 {
   "type": "battery_patent_monitor",
-  "lastUpdated": "2026-12-07T03:53:58.928Z",
-  "weekOf": "2026-12-07",
+  "lastUpdated": "2026-12-14T10:21:16.280Z",
+  "weekOf": "2026-12-14",
   "description": "배터리·EV 특허 모니터링 — 주간 수집",
   "note": "⚠️ 자동 수집 결과입니다. 대시보드 반영 전 사용자 확인 필요.",
-  "totalItems": 7,
+  "totalItems": 10,
   "companyStats": {
-    "Other": 5,
-    "Panasonic": 2
+    "Startup": 2,
+    "Other": 4,
+    "Hyundai": 1,
+    "CATL": 2,
+    "Tesla": 1
   },
   "techStats": {
-    "전고체": 2,
-    "기타": 4,
-    "BMS/열관리": 1
+    "음극재": 2,
+    "전고체": 3,
+    "기타": 5
   },
   "items": [
     {
-      "title": "SNU and Fuzhou University develop solid electrolyte that extends all-solid-state battery life at high voltage - DongA Science",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6X3ZLOERCUXBHaVY5cS1VM0xlbERHVzNQQVM3aDNMS0Q4VkRtU3Nxd0Y2cnhQSnRYSWFOclRxcUNCaEdackllT1lQNHdpMnJaY0p0aQ?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 05:41:00 GMT",
-      "source": "DongA Science",
+      "title": "Solidion Technology (NASDAQ: STI) Granted a New US Patent on a Silane-free Silicon Anode Technology for the Space, Drone, AI Data Center and Robotics Industry - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV1NJZmhGVC1QRFI3N281NEZOa0xzWGlBMzhmaEljRGktMTZiZmFNSWcyaE1pUnJnNGw2SXlwbHVsNTNtdVdYLVVxNzNjdmljQTV3LUF2UUNVX1Y3enkxdlV6aWtLenpOLTRNWmppb3dFLTdpc25aTmg2MDNSUmhIRjlBb3U3OUFHV0l2Zw?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 11:00:00 GMT",
+      "source": "Yahoo Finance",
+      "company": "Startup",
+      "tech": "음극재",
+      "score": 4
+    },
+    {
+      "title": "Gap-filling electrolyte helps solid-state batteries last longer without high pressure - Tech Xplore",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRE5EaVBnS2VTaVZtSWVicWlUVDMzS1FKMG9DRVlyUG1TVGJram55eVlEWnhtcm1mcEtSRklGSlYyVXBvV3lMTlZZbTdNVENVZV9uUXhfeXRyS1hFaDdlbm0yaWNfZTltdS1fSF93cVptMzVTMVBPRGpYaERHQnQ2OXpiMDk?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 21:20:10 GMT",
+      "source": "Tech Xplore",
       "company": "Other",
       "tech": "전고체",
       "score": 2
     },
     {
-      "title": "Seoul National University and Fuzhou University Joint Research Team Solve the \"Contact Challenge\" Blocking Commercialization of All-Solid-State Batteries - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oY0lNejZrX1lkR3VJVUZ4cmJjOERINkZSZFdRcTNzVTdiUUU3cFdrM0c3T1BYUUdmYUE5MVQ5RUdrNm14dzVrZGU0bThmRklHSnFPall5VkxoWFVUYVZ3T2N4MkRmSEY3bFdUX3d4WDdWMTV0M2c?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 06:56:00 GMT",
-      "source": "BigGo Finance",
+      "title": "Hyundai Motor Selects Mplus to Replace Key Solid-State Battery Equipment - THE ELEC, Korea Electronics Industry Media",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01WnpJVUU2QUtmSVM5WllyYW1od1FHdGw3TENXRC12YkIyVVZnMzRUTXB1V2hfcVpwamhCZjdDOV9JM3ZLb09MaGFabkhHVkxFdmozZ0p3R3NaMHBMWkFYWDRrYVoyMlk?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 22:48:42 GMT",
+      "source": "THE ELEC, Korea Electronics Industry Media",
+      "company": "Hyundai",
+      "tech": "전고체",
+      "score": 2
+    },
+    {
+      "title": "Solidion Wins US 12,785,088 Silane-Free Anode Patent - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmF2UXpxRWh4YTFlT3RYMlJmelpkc1dERk5TazZVbi1NdDVkdmdsdC1jNG9Rb0g2MGpzaGNwaGpJUDg2SWFYZDFGVFZSaUJhaDNIWUNrRlhVaHVDNGNmQW9rdXhTRTFwSndieGJjQ1RBcC10MmRyR05qVEtja0NQSEZFOE1DQVR2?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 11:59:30 GMT",
+      "source": "shattered.io",
+      "company": "Startup",
+      "tech": "음극재",
+      "score": 2
+    },
+    {
+      "title": "Shoosmiths takes on Taylor Wessing Paris office in major IP expansion - Managing Intellectual Property",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVWl6eWVhN2JENlRjMlI2SjRPb2dKY3I1UWNCd0c5R0F5dzRHWGtzWFM2Q1EwOXpUTnBQUUlUQVV4czFZdi00SDdPNFVHQlowanliNzNZZnVRNnNnYS1ncFZETDFldTBrZUZ3dTV5UEN6TGxTaVdXcUFaWHJtS1pGUU00dEpSTWFBSVdfZGl6TW14cmQzb2xtS29zMTdIRHRVcm8zQzVzZ21GbjdHMUF0SUhRa1BraS1vVHozSEs2czQtWXd3dTNfeWg2NF96NEk?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 12:48:36 GMT",
+      "source": "Managing Intellectual Property",
+      "company": "Other",
+      "tech": "기타",
+      "score": 2
+    },
+    {
+      "title": "Humanoids emerge as first market for solid-state batteries - Aju Press",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HQUtvSnNQU3JmZmdsbW9jQkg2Q2pFRUQ2eTAyc1BWUFdsZkdWUFhLYzItVTRZVnlXTmJxa1RFdW1DQnVDcnJWTU9lbzVUUDc4OVA0TV9CN2VhMm8?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 04:36:25 GMT",
+      "source": "Aju Press",
       "company": "Other",
       "tech": "전고체",
       "score": 1
     },
     {
-      "title": "Eve Energy vows to fight second US patent claim as Chinese rivals gain ground - South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVmFwQl94bUtjVlVKbXgybXgzRXBoMTJjRW5Hajg2LWxGeVhaM3BLbTZnSlZuWjUwa3A5R0VPVjhqOEp5MnhtRDNNdldYaExHQjVQYmhRNUIxQmpkZ1hfMHBzVjk5QW1nOERsdzhmU1pJZFZJcmtaTmJ0OWQzeTVsc1BOMERrdTZPenQ4ektvYTl5MXB5eHBaY1ZlT0pRZEl6X3U3SlBJWDNPaEpiQU8yVC0yVWNSUmpWQnpJRGJwYldPYmJNZ0FxMdIByAFBVV95cUxPSjFocEthOEVJWEVsbWV1aTV4cGotZVB0bWdtaG8tN0d2ZG9uNlRZZDBTV3FMd0ZNRWhNaWtQdWIxSk5iMV9JekNpT0owdEwyLU9VYU1VTlNpNndEdlV5VTZYdml2cUlDeTJLdVJkZE9vWmxLbEYyWUxoV2szQnVzXy1fWldIM1V4TVRIU2N2SmRfYmJRd3hkeW9SNThlamEwS09QOGxGUmZHQ0hRMlJiLW9nc2RVRFdvS2hYbGVDRnd5YlhzZk84Zg?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 08:00:07 GMT",
-      "source": "South China Morning Post",
+      "title": "DEEPX Wins Top Award in IP-R&D Excellence Program - THE ELEC, Korea Electronics Industry Media",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zOHRfeGJPcFBBdEUyMS1fWkRqVlVOal93THFlVjNFYkxuU2UyZ0JqT3M2QmpfY2JUVnpTVEZBUnVrY093OVVZZ1JyTWZuYmZhSDhZOGVHRmtlZE92WnRXV0ZMNjY0MVE?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 16:35:40 GMT",
+      "source": "THE ELEC, Korea Electronics Industry Media",
       "company": "Other",
       "tech": "기타",
       "score": 1
     },
     {
-      "title": "GM's new patent could solve the biggest problem for EVs in winter - The Tennessean",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdFJBdzU0YUdZaGc3SXBzTWhTbndNOTZmUVN6eXVOYU8wLWhocXN4N3MyVW55Vzh6WE5uRjZRSEhFN2xCeGRIYTQyNkRFY3RPYW5aOTF0Y1VIWV9LLTVGVmtZMDd2bUxjeF9VV2h2NWc0eS1XakpSX21hckZJbVB0UUFGbTVycWN6dEtKOUs0aDItWS1PZzBWRWhvYUYtaHFzSUJoT2lOaXp4SlB5NlQ0cUVGRGUxbmp0eWE2Tnh4dXQ?oc=5",
-      "pubDate": "Thu, 03 Dec 2026 11:07:00 GMT",
-      "source": "The Tennessean",
-      "company": "Other",
-      "tech": "기타",
-      "score": 1
-    },
-    {
-      "title": "Supply Chain Resiliency: How Top 10 Factories of BMS Protection Board in the Industry Manage Global Shortages - The Des Moines Register",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTWVLOU03cTlnZ2k1d2paUUdkS0o0dWlsaENzTDJVODQzanB6bkprcXljeERvRzdKYnI2aVdXUzV5WndSUzYyb2Vuay1pUGdzRENtN0JYU3ZHbGJmMHVGSl9hNVZoWFpPR1lCZjhkalRlMkRhN29hM0k4R01qOEJpTmN3RnoxdVVWd0g5OEhYc0dLUW95YXF0ZWdhMUtSZGl6NURiSkt5OWxndi12YWx1UXNEajVlYkRlSGxMSFg3X1dvUkg5VDljckxSMjEwejBKY0dmcWNIdXhpdVVKV1VFNGRBZHhNMWl1aTB6UzhtaVRqbC12QUpLcF92VkdzcVE?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 16:11:46 GMT",
-      "source": "The Des Moines Register",
-      "company": "Other",
-      "tech": "BMS/열관리",
-      "score": 1
-    },
-    {
-      "title": "Panasonic Energy Sues China's EVE Energy in U.S. for Patent Infringement; BMW and Bosch Named Co-Defendants - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aNWdDMWRmZU1IYXVLa1I3WkJHZk5qWUVzNGdONlBTOVM4a0FDWUUtelNyMVRrYjJaWlZGb09TcWRENnZVdU1FZVYtQ3BJTnl3XzF6aFBhdWJ2cGFrUVhxOXc4VVgwSHd6dlpndl9ZRmJPVEJJOFE?oc=5",
-      "pubDate": "Thu, 03 Dec 2026 12:25:00 GMT",
+      "title": "CATL sues used-car dealer for over 100 million yuan, patent battle seen as jab at Sunwoda - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ueGFTdGZYeTJMLTgtWmJlOHloRlpXaUhsd3VyRnZMeFVmWDVfLUJSLXRqNGRaSDEtUTdOeGNTRGtwVHozOUJyUFYzcXo3RkRwamtaaFpqdjQzTU5oWE1hLTM1YzZwSFJxTTRuUzZ6eUtGaG9Kbmc?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 12:26:00 GMT",
       "source": "BigGo Finance",
-      "company": "Panasonic",
+      "company": "CATL",
       "tech": "기타",
       "score": 1
     },
     {
-      "title": "Panasonic Sues China’s EVE Energy in U.S. Over Battery Patents - Caixin Global",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNkJ3SGZKU0Rnc3pIc0ZHaHBGVDMtTGVrTFZYWTJzYVAyM2hLdjFzbUNpNTNJM2N5MFl6SDA0NzlJWHJMMjEzUENzNURKVlhsSVdCRDNSUlQ3N0hmTmNLRFIzM0piLWVBbFdKdzg4LVc3Mm1HYk1ZUmE5Uy1vbkpBRTc3RFV6QW1nZnNCVE5NeXpldEJEM3lUWXNNTUU4ZDduZVBtelpsb29xNUUwLTdIbEJ5LWg?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 15:46:00 GMT",
-      "source": "Caixin Global",
-      "company": "Panasonic",
+      "title": "CATL Cuts Storage Cell Price for Double 12 as BofA Slashes Targets and Sunwoda Challenges Patents - ad-hoc-news.de",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZ2tjTGdkbHB5N3NnUU5rRUNjVmMxQ0c1bzJ4VXktNlFyd1N3QVBMVXBmWGt4emNrYVRKM0p5ZGRBSjlLTU8zR0RqT3QyM1h2YzJyejBxSS02NDNKRFRRM0FBMW1YMDk4SmUzcFc0bEZ5Rkc2d3p3YjNCZ2NZVjhrUXhlZU8wVENpMHFSSXY5cDNmRXpqZHdqSkk2eGRiUDlsRk9VZUk3anhTLXJQOU52aGs4UEppQXJEZVFTVEJnR0FjTTdaRkRXNXRVZFI0cnNDYU5iZFhOVUxqNmlrMXpEc2NrNk92cGdYV1l0bmNCVDViUnIyVU5PZlBsVnVZQQ?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 06:23:22 GMT",
+      "source": "ad-hoc-news.de",
+      "company": "CATL",
+      "tech": "기타",
+      "score": 1
+    },
+    {
+      "title": "Tesla Ends Two-Year Battery Battle With Its Equipment Supplier - TeslaNorth.com",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5CbHgtOTZzR3pRNGE2NENyU0ZfVGZqY1dzZW1Hc25Celhzb0laN08zUUdBU1dDQUk1UWc1MkpodUVabGt3QVF4d3luRlBhby1hVXJYMkZISHE3QWV3eWpsZmdFYWlqOUh2ejdqSUJUTkZNODM1aFYwVWEyZ1E?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 16:06:51 GMT",
+      "source": "TeslaNorth.com",
+      "company": "Tesla",
       "tech": "기타",
       "score": 1
     }
