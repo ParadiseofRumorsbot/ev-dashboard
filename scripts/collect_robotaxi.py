@@ -159,7 +159,8 @@ def read_miles(page):
 def collect_tesla(page):
     resp = page.goto("https://www.tesla.com/fsd/safety", wait_until="networkidle", timeout=90000)
     if resp is None or resp.status != 200:
-        errors.append(f"tesla.com/fsd/safety 응답 {resp.status if resp else '없음'} → FSD 마일 건너뜀")
+        # 서버 IP 는 평소 403(봇 차단) — 매일 알림이 가지 않게 출력만 하고, FSD 마일은 PC 예약 작업이 채움
+        print(f"tesla.com/fsd/safety 응답 {resp.status if resp else '없음'} → FSD 마일 건너뜀")
         return
     time.sleep(5)
     a = read_miles(page)
