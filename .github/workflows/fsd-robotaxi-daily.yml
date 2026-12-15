@@ -1,0 +1,35 @@
+name: FSD·Robotaxi daily collect → Notion
+
+on:
+  schedule:
+    - cron: '30 20 * * *'   # KST 05:30 — 05:50 sync-all 이 JSON 으로 옮기고 06:50 deploy-pages 가 배포
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: '1 이면 Notion 쓰기·텔레그램 없이 출력만'
+        required: false
+        default: '0'
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Playwright Chromium
+        run: |
+          pip install playwright==1.49.1
+          python -m playwright install --with-deps chromium
+
+      - name: Collect → Notion FSD 메트릭 DB
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          NOTION_FSD_METRICS_DB_ID: ${{ secrets.NOTION_FSD_METRICS_DB_ID }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
+        run: python scripts/collect_robotaxi.py
