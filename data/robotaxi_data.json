@@ -1,19 +1,68 @@
 {
-  "syncedAt": "2026-12-17T23:55:47.383Z",
+  "syncedAt": "2026-12-18T23:55:44.146Z",
   "metrics": {
+    "orlando_unsupervised": {
+      "key": "orlando_unsupervised",
+      "value": 11,
+      "unit": "대",
+      "date": "2026-12-19",
+      "note": "현재 서비스 중 · 직전 12/16 13대 · robotaxitracker.com 12/19"
+    },
+    "houston_unsupervised": {
+      "key": "houston_unsupervised",
+      "value": 163,
+      "unit": "대",
+      "date": "2026-12-19",
+      "note": "현재 서비스 중 · 직전 12/17 161대 · robotaxitracker.com 12/19"
+    },
+    "miami_unsupervised": {
+      "key": "miami_unsupervised",
+      "value": 264,
+      "unit": "대",
+      "date": "2026-12-19",
+      "note": "현재 서비스 중 · 직전 12/18 248대 · robotaxitracker.com 12/19"
+    },
+    "austin_unsupervised": {
+      "key": "austin_unsupervised",
+      "value": 882,
+      "unit": "대",
+      "date": "2026-12-19",
+      "note": "현재 서비스 중 · 직전 12/18 878대 · robotaxitracker.com 12/19"
+    },
+    "total_unsupervised": {
+      "key": "total_unsupervised",
+      "value": 1853,
+      "unit": "대",
+      "date": "2026-12-19",
+      "note": "현재 서비스 중 무감독(전 8개 도시, 트래커 'In service · unsupervised') · 도로 목격 1,348 + DMV 등록만 505 · Model Y 796 + Cybercab 1,057 · 30일 +464 · 직전 12/18 1,833대 · robotaxitracker.com 12/19"
+    },
+    "texas_dmv_cybercab": {
+      "key": "texas_dmv_cybercab",
+      "value": 1712,
+      "unit": "대",
+      "date": "2026-12-19",
+      "note": "TxDMV 등록 VIN 차종별 직접 집계(VIN 5YJAJE). 직전 12/15 1,561대 대비 +151; 등록 합계 2,446대 중 70.0%. 실제 상업 운행·생산량 아님. 2026-12-19 확인."
+    },
+    "texas_dmv_model_y": {
+      "key": "texas_dmv_model_y",
+      "value": 734,
+      "unit": "대",
+      "date": "2026-12-19",
+      "note": "TxDMV 등록 VIN 차종별 직접 집계(VIN 7SAYGD). 직전 12/15 734대 대비 +0. 실제 운행 대수 아님. 2026-12-19 확인."
+    },
+    "texas_dmv_registered": {
+      "key": "texas_dmv_registered",
+      "value": 2446,
+      "unit": "대",
+      "date": "2026-12-19",
+      "note": "TxDMV Tesla Robotaxi, LLC 차량 목록 2,446개 고유 VIN 직접 집계(2026-12-19): Model Y 734 + Cybercab 1,712. 직전 12/15 2,295대 대비 +151. 등록 대수이며 실제 운행·30일 활성·트래커 전체와 별도. 출처: https://txmccs.txdmv.gov/truckstop/companies/81edcff1-8a6e-4ed0-be1f-60668515e223/automated-motor-vehicles"
+    },
     "san_antonio_unsupervised": {
       "key": "san_antonio_unsupervised",
       "value": 66,
       "unit": "대",
       "date": "2026-12-18",
       "note": "현재 서비스 중 · 직전 12/15 65대 · robotaxitracker.com 12/18"
-    },
-    "miami_unsupervised": {
-      "key": "miami_unsupervised",
-      "value": 248,
-      "unit": "대",
-      "date": "2026-12-18",
-      "note": "현재 서비스 중 · 직전 12/16 246대 · robotaxitracker.com 12/18"
     },
     "dallas_unsupervised": {
       "key": "dallas_unsupervised",
@@ -22,40 +71,12 @@
       "date": "2026-12-18",
       "note": "현재 서비스 중 · 직전 12/17 373대 · robotaxitracker.com 12/18"
     },
-    "austin_unsupervised": {
-      "key": "austin_unsupervised",
-      "value": 878,
-      "unit": "대",
-      "date": "2026-12-18",
-      "note": "현재 서비스 중 · 직전 12/17 871대 · robotaxitracker.com 12/18"
-    },
-    "total_unsupervised": {
-      "key": "total_unsupervised",
-      "value": 1833,
-      "unit": "대",
-      "date": "2026-12-18",
-      "note": "현재 서비스 중 무감독(전 8개 도시, 트래커 'In service · unsupervised') · 도로 목격 1,310 + DMV 등록만 523 · Model Y 786 + Cybercab 1,047 · 30일 +455 · 직전 12/17 1,821대 · robotaxitracker.com 12/18"
-    },
     "tampa_unsupervised": {
       "key": "tampa_unsupervised",
       "value": 29,
       "unit": "대",
       "date": "2026-12-17",
       "note": "현재 서비스 중 · 직전 12/5 28대 · robotaxitracker.com 12/17"
-    },
-    "houston_unsupervised": {
-      "key": "houston_unsupervised",
-      "value": 161,
-      "unit": "대",
-      "date": "2026-12-17",
-      "note": "현재 서비스 중 · 직전 12/15 159대 · robotaxitracker.com 12/17"
-    },
-    "orlando_unsupervised": {
-      "key": "orlando_unsupervised",
-      "value": 13,
-      "unit": "대",
-      "date": "2026-12-16",
-      "note": "현재 서비스 중(트래커 '13+' 표기) · 직전 12/15 14대 · robotaxitracker.com 12/16"
     },
     "daily_miles": {
       "key": "daily_miles",
@@ -77,27 +98,6 @@
       "unit": "대",
       "date": "2026-12-15",
       "note": "현재 서비스 중 · 직전 12/5 55대 · robotaxitracker.com 12/15"
-    },
-    "texas_dmv_cybercab": {
-      "key": "texas_dmv_cybercab",
-      "value": 1561,
-      "unit": "대",
-      "date": "2026-12-15",
-      "note": "TxDMV 등록 VIN 차종별 직접 집계(VIN 5YJAJE). 직전 12/5 1,224대 대비 +337; 등록 합계 2,295대 중 68.0%. 실제 상업 운행·생산량 아님. 2026-12-15 확인."
-    },
-    "texas_dmv_model_y": {
-      "key": "texas_dmv_model_y",
-      "value": 734,
-      "unit": "대",
-      "date": "2026-12-15",
-      "note": "TxDMV 등록 VIN 차종별 직접 집계(VIN 7SAYGD). 직전 12/5 734대 대비 +0. 실제 운행 대수 아님. 2026-12-15 확인."
-    },
-    "texas_dmv_registered": {
-      "key": "texas_dmv_registered",
-      "value": 2295,
-      "unit": "대",
-      "date": "2026-12-15",
-      "note": "TxDMV Tesla Robotaxi, LLC 차량 목록 2,295개 고유 VIN 직접 집계(2026-12-15): Model Y 734 + Cybercab 1,561. 직전 12/5 1,958대 대비 +337. 등록 대수이며 실제 운행·30일 활성·트래커 전체와 별도. 출처: https://txmccs.txdmv.gov/truckstop/companies/81edcff1-8a6e-4ed0-be1f-60668515e223/automated-motor-vehicles"
     },
     "total_registered": {
       "key": "total_registered",
@@ -150,18 +150,72 @@
     }
   },
   "history": {
-    "san_antonio_unsupervised": [
+    "orlando_unsupervised": [
+      {
+        "date": "2026-09-04",
+        "value": 3
+      },
+      {
+        "date": "2026-09-20",
+        "value": 3
+      },
+      {
+        "date": "2026-10-22",
+        "value": 5
+      },
       {
         "date": "2026-12-05",
-        "value": 66
+        "value": 13
       },
       {
         "date": "2026-12-15",
-        "value": 65
+        "value": 14
       },
       {
-        "date": "2026-12-18",
-        "value": 66
+        "date": "2026-12-16",
+        "value": 13
+      },
+      {
+        "date": "2026-12-19",
+        "value": 11
+      }
+    ],
+    "houston_unsupervised": [
+      {
+        "date": "2026-05-13",
+        "value": 6
+      },
+      {
+        "date": "2026-07-20",
+        "value": 6
+      },
+      {
+        "date": "2026-09-04",
+        "value": 32
+      },
+      {
+        "date": "2026-09-20",
+        "value": 32
+      },
+      {
+        "date": "2026-10-22",
+        "value": 33
+      },
+      {
+        "date": "2026-12-05",
+        "value": 160
+      },
+      {
+        "date": "2026-12-15",
+        "value": 159
+      },
+      {
+        "date": "2026-12-17",
+        "value": 161
+      },
+      {
+        "date": "2026-12-19",
+        "value": 163
       }
     ],
     "miami_unsupervised": [
@@ -192,48 +246,10 @@
       {
         "date": "2026-12-18",
         "value": 248
-      }
-    ],
-    "dallas_unsupervised": [
-      {
-        "date": "2026-05-13",
-        "value": 5
       },
       {
-        "date": "2026-07-20",
-        "value": 5
-      },
-      {
-        "date": "2026-09-04",
-        "value": 39
-      },
-      {
-        "date": "2026-09-20",
-        "value": 51
-      },
-      {
-        "date": "2026-10-22",
-        "value": 72
-      },
-      {
-        "date": "2026-12-05",
-        "value": 261
-      },
-      {
-        "date": "2026-12-15",
-        "value": 273
-      },
-      {
-        "date": "2026-12-16",
-        "value": 277
-      },
-      {
-        "date": "2026-12-17",
-        "value": 373
-      },
-      {
-        "date": "2026-12-18",
-        "value": 375
+        "date": "2026-12-19",
+        "value": 264
       }
     ],
     "austin_unsupervised": [
@@ -280,6 +296,10 @@
       {
         "date": "2026-12-18",
         "value": 878
+      },
+      {
+        "date": "2026-12-19",
+        "value": 882
       }
     ],
     "total_unsupervised": [
@@ -326,6 +346,140 @@
       {
         "date": "2026-12-18",
         "value": 1833
+      },
+      {
+        "date": "2026-12-19",
+        "value": 1853
+      }
+    ],
+    "texas_dmv_cybercab": [
+      {
+        "date": "2026-10-09",
+        "value": 319
+      },
+      {
+        "date": "2026-10-22",
+        "value": 349
+      },
+      {
+        "date": "2026-12-05",
+        "value": 1224
+      },
+      {
+        "date": "2026-12-15",
+        "value": 1561
+      },
+      {
+        "date": "2026-12-19",
+        "value": 1712
+      }
+    ],
+    "texas_dmv_model_y": [
+      {
+        "date": "2026-10-09",
+        "value": 420
+      },
+      {
+        "date": "2026-10-22",
+        "value": 462
+      },
+      {
+        "date": "2026-12-05",
+        "value": 734
+      },
+      {
+        "date": "2026-12-15",
+        "value": 734
+      },
+      {
+        "date": "2026-12-19",
+        "value": 734
+      }
+    ],
+    "texas_dmv_registered": [
+      {
+        "date": "2026-09-04",
+        "value": 420
+      },
+      {
+        "date": "2026-09-20",
+        "value": 448
+      },
+      {
+        "date": "2026-10-09",
+        "value": 739
+      },
+      {
+        "date": "2026-10-22",
+        "value": 811
+      },
+      {
+        "date": "2026-12-05",
+        "value": 1958
+      },
+      {
+        "date": "2026-12-15",
+        "value": 2295
+      },
+      {
+        "date": "2026-12-19",
+        "value": 2446
+      }
+    ],
+    "san_antonio_unsupervised": [
+      {
+        "date": "2026-12-05",
+        "value": 66
+      },
+      {
+        "date": "2026-12-15",
+        "value": 65
+      },
+      {
+        "date": "2026-12-18",
+        "value": 66
+      }
+    ],
+    "dallas_unsupervised": [
+      {
+        "date": "2026-05-13",
+        "value": 5
+      },
+      {
+        "date": "2026-07-20",
+        "value": 5
+      },
+      {
+        "date": "2026-09-04",
+        "value": 39
+      },
+      {
+        "date": "2026-09-20",
+        "value": 51
+      },
+      {
+        "date": "2026-10-22",
+        "value": 72
+      },
+      {
+        "date": "2026-12-05",
+        "value": 261
+      },
+      {
+        "date": "2026-12-15",
+        "value": 273
+      },
+      {
+        "date": "2026-12-16",
+        "value": 277
+      },
+      {
+        "date": "2026-12-17",
+        "value": 373
+      },
+      {
+        "date": "2026-12-18",
+        "value": 375
       }
     ],
     "tampa_unsupervised": [
@@ -348,66 +502,6 @@
       {
         "date": "2026-12-17",
         "value": 29
-      }
-    ],
-    "houston_unsupervised": [
-      {
-        "date": "2026-05-13",
-        "value": 6
-      },
-      {
-        "date": "2026-07-20",
-        "value": 6
-      },
-      {
-        "date": "2026-09-04",
-        "value": 32
-      },
-      {
-        "date": "2026-09-20",
-        "value": 32
-      },
-      {
-        "date": "2026-10-22",
-        "value": 33
-      },
-      {
-        "date": "2026-12-05",
-        "value": 160
-      },
-      {
-        "date": "2026-12-15",
-        "value": 159
-      },
-      {
-        "date": "2026-12-17",
-        "value": 161
-      }
-    ],
-    "orlando_unsupervised": [
-      {
-        "date": "2026-09-04",
-        "value": 3
-      },
-      {
-        "date": "2026-09-20",
-        "value": 3
-      },
-      {
-        "date": "2026-10-22",
-        "value": 5
-      },
-      {
-        "date": "2026-12-05",
-        "value": 13
-      },
-      {
-        "date": "2026-12-15",
-        "value": 14
-      },
-      {
-        "date": "2026-12-16",
-        "value": 13
       }
     ],
     "daily_miles": [
@@ -478,68 +572,6 @@
       {
         "date": "2026-12-15",
         "value": 63
-      }
-    ],
-    "texas_dmv_cybercab": [
-      {
-        "date": "2026-10-09",
-        "value": 319
-      },
-      {
-        "date": "2026-10-22",
-        "value": 349
-      },
-      {
-        "date": "2026-12-05",
-        "value": 1224
-      },
-      {
-        "date": "2026-12-15",
-        "value": 1561
-      }
-    ],
-    "texas_dmv_model_y": [
-      {
-        "date": "2026-10-09",
-        "value": 420
-      },
-      {
-        "date": "2026-10-22",
-        "value": 462
-      },
-      {
-        "date": "2026-12-05",
-        "value": 734
-      },
-      {
-        "date": "2026-12-15",
-        "value": 734
-      }
-    ],
-    "texas_dmv_registered": [
-      {
-        "date": "2026-09-04",
-        "value": 420
-      },
-      {
-        "date": "2026-09-20",
-        "value": 448
-      },
-      {
-        "date": "2026-10-09",
-        "value": 739
-      },
-      {
-        "date": "2026-10-22",
-        "value": 811
-      },
-      {
-        "date": "2026-12-05",
-        "value": 1958
-      },
-      {
-        "date": "2026-12-15",
-        "value": 2295
       }
     ],
     "total_registered": [
