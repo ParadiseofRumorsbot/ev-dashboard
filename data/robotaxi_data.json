@@ -1,6 +1,20 @@
 {
-  "syncedAt": "2026-12-18T23:55:44.146Z",
+  "syncedAt": "2026-12-19T23:35:46.964Z",
   "metrics": {
+    "dallas_unsupervised": {
+      "key": "dallas_unsupervised",
+      "value": 376,
+      "unit": "대",
+      "date": "2026-12-20",
+      "note": "현재 서비스 중 · 직전 12/18 375대 · robotaxitracker.com 12/20"
+    },
+    "total_unsupervised": {
+      "key": "total_unsupervised",
+      "value": 1854,
+      "unit": "대",
+      "date": "2026-12-20",
+      "note": "현재 서비스 중 무감독(전 8개 도시, 트래커 'In service · unsupervised') · 도로 목격 1,351 + DMV 등록만 503 · Model Y 796 + Cybercab 1,058 · 30일 +446 · 직전 12/19 1,853대 · robotaxitracker.com 12/20"
+    },
     "orlando_unsupervised": {
       "key": "orlando_unsupervised",
       "value": 11,
@@ -29,13 +43,6 @@
       "date": "2026-12-19",
       "note": "현재 서비스 중 · 직전 12/18 878대 · robotaxitracker.com 12/19"
     },
-    "total_unsupervised": {
-      "key": "total_unsupervised",
-      "value": 1853,
-      "unit": "대",
-      "date": "2026-12-19",
-      "note": "현재 서비스 중 무감독(전 8개 도시, 트래커 'In service · unsupervised') · 도로 목격 1,348 + DMV 등록만 505 · Model Y 796 + Cybercab 1,057 · 30일 +464 · 직전 12/18 1,833대 · robotaxitracker.com 12/19"
-    },
     "texas_dmv_cybercab": {
       "key": "texas_dmv_cybercab",
       "value": 1712,
@@ -63,13 +70,6 @@
       "unit": "대",
       "date": "2026-12-18",
       "note": "현재 서비스 중 · 직전 12/15 65대 · robotaxitracker.com 12/18"
-    },
-    "dallas_unsupervised": {
-      "key": "dallas_unsupervised",
-      "value": 375,
-      "unit": "대",
-      "date": "2026-12-18",
-      "note": "현재 서비스 중 · 직전 12/17 373대 · robotaxitracker.com 12/18"
     },
     "tampa_unsupervised": {
       "key": "tampa_unsupervised",
@@ -150,6 +150,106 @@
     }
   },
   "history": {
+    "dallas_unsupervised": [
+      {
+        "date": "2026-05-13",
+        "value": 5
+      },
+      {
+        "date": "2026-07-20",
+        "value": 5
+      },
+      {
+        "date": "2026-09-04",
+        "value": 39
+      },
+      {
+        "date": "2026-09-20",
+        "value": 51
+      },
+      {
+        "date": "2026-10-22",
+        "value": 72
+      },
+      {
+        "date": "2026-12-05",
+        "value": 261
+      },
+      {
+        "date": "2026-12-15",
+        "value": 273
+      },
+      {
+        "date": "2026-12-16",
+        "value": 277
+      },
+      {
+        "date": "2026-12-17",
+        "value": 373
+      },
+      {
+        "date": "2026-12-18",
+        "value": 375
+      },
+      {
+        "date": "2026-12-20",
+        "value": 376
+      }
+    ],
+    "total_unsupervised": [
+      {
+        "date": "2026-05-13",
+        "value": 39
+      },
+      {
+        "date": "2026-06-08",
+        "value": 39
+      },
+      {
+        "date": "2026-07-20",
+        "value": 39
+      },
+      {
+        "date": "2026-09-04",
+        "value": 214
+      },
+      {
+        "date": "2026-09-20",
+        "value": 309
+      },
+      {
+        "date": "2026-10-22",
+        "value": 511
+      },
+      {
+        "date": "2026-12-05",
+        "value": 1412
+      },
+      {
+        "date": "2026-12-15",
+        "value": 1709
+      },
+      {
+        "date": "2026-12-16",
+        "value": 1719
+      },
+      {
+        "date": "2026-12-17",
+        "value": 1821
+      },
+      {
+        "date": "2026-12-18",
+        "value": 1833
+      },
+      {
+        "date": "2026-12-19",
+        "value": 1853
+      },
+      {
+        "date": "2026-12-20",
+        "value": 1854
+      }
+    ],
     "orlando_unsupervised": [
       {
         "date": "2026-09-04",
@@ -302,56 +402,6 @@
         "value": 882
       }
     ],
-    "total_unsupervised": [
-      {
-        "date": "2026-05-13",
-        "value": 39
-      },
-      {
-        "date": "2026-06-08",
-        "value": 39
-      },
-      {
-        "date": "2026-07-20",
-        "value": 39
-      },
-      {
-        "date": "2026-09-04",
-        "value": 214
-      },
-      {
-        "date": "2026-09-20",
-        "value": 309
-      },
-      {
-        "date": "2026-10-22",
-        "value": 511
-      },
-      {
-        "date": "2026-12-05",
-        "value": 1412
-      },
-      {
-        "date": "2026-12-15",
-        "value": 1709
-      },
-      {
-        "date": "2026-12-16",
-        "value": 1719
-      },
-      {
-        "date": "2026-12-17",
-        "value": 1821
-      },
-      {
-        "date": "2026-12-18",
-        "value": 1833
-      },
-      {
-        "date": "2026-12-19",
-        "value": 1853
-      }
-    ],
     "texas_dmv_cybercab": [
       {
         "date": "2026-10-09",
@@ -438,48 +488,6 @@
       {
         "date": "2026-12-18",
         "value": 66
-      }
-    ],
-    "dallas_unsupervised": [
-      {
-        "date": "2026-05-13",
-        "value": 5
-      },
-      {
-        "date": "2026-07-20",
-        "value": 5
-      },
-      {
-        "date": "2026-09-04",
-        "value": 39
-      },
-      {
-        "date": "2026-09-20",
-        "value": 51
-      },
-      {
-        "date": "2026-10-22",
-        "value": 72
-      },
-      {
-        "date": "2026-12-05",
-        "value": 261
-      },
-      {
-        "date": "2026-12-15",
-        "value": 273
-      },
-      {
-        "date": "2026-12-16",
-        "value": 277
-      },
-      {
-        "date": "2026-12-17",
-        "value": 373
-      },
-      {
-        "date": "2026-12-18",
-        "value": 375
       }
     ],
     "tampa_unsupervised": [
