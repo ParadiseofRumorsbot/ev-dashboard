@@ -1,110 +1,145 @@
 {
   "type": "battery_patent_monitor",
-  "lastUpdated": "2026-12-14T10:21:16.280Z",
-  "weekOf": "2026-12-14",
+  "lastUpdated": "2026-12-21T01:42:41.422Z",
+  "weekOf": "2026-12-21",
   "description": "배터리·EV 특허 모니터링 — 주간 수집",
   "note": "⚠️ 자동 수집 결과입니다. 대시보드 반영 전 사용자 확인 필요.",
-  "totalItems": 10,
+  "totalItems": 14,
   "companyStats": {
-    "Startup": 2,
-    "Other": 4,
-    "Hyundai": 1,
     "CATL": 2,
-    "Tesla": 1
+    "BYD": 1,
+    "Other": 9,
+    "BMW": 2
   },
   "techStats": {
-    "음극재": 2,
     "전고체": 3,
-    "기타": 5
+    "기타": 10,
+    "셀 구조": 1
   },
   "items": [
     {
-      "title": "Solidion Technology (NASDAQ: STI) Granted a New US Patent on a Silane-free Silicon Anode Technology for the Space, Drone, AI Data Center and Robotics Industry - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV1NJZmhGVC1QRFI3N281NEZOa0xzWGlBMzhmaEljRGktMTZiZmFNSWcyaE1pUnJnNGw2SXlwbHVsNTNtdVdYLVVxNzNjdmljQTV3LUF2UUNVX1Y3enkxdlV6aWtLenpOLTRNWmppb3dFLTdpc25aTmg2MDNSUmhIRjlBb3U3OUFHV0l2Zw?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 11:00:00 GMT",
-      "source": "Yahoo Finance",
-      "company": "Startup",
-      "tech": "음극재",
-      "score": 4
+      "title": "CATL advances solid-state battery development with seven patent applications - electrive.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS0IyWDhSYmt5YU1LVGVfY3FtVFZVSU8ycjdDbkZ2U3o3UGRrRy1QclpzN3dOYlMtM2Q1RWFOQ3JpdG9MNG1rZlZ2OGVRVEpJd05HZlR1ZTUtd1RCc0pKN0w1Ym54bWFGX3N0b3NQZV9PVS1Pc3RlZXN6T3BwQXhOR2daSndhSUMzaWNmd3NSMU15eDE3Y0pwSWhCb0U2Mmt3RnVJR01KOUxhRmRRX3Z5anFNb2c?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 14:30:00 GMT",
+      "source": "electrive.com",
+      "company": "CATL",
+      "tech": "전고체",
+      "score": 3
     },
     {
-      "title": "Gap-filling electrolyte helps solid-state batteries last longer without high pressure - Tech Xplore",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRE5EaVBnS2VTaVZtSWVicWlUVDMzS1FKMG9DRVlyUG1TVGJram55eVlEWnhtcm1mcEtSRklGSlYyVXBvV3lMTlZZbTdNVENVZV9uUXhfeXRyS1hFaDdlbm0yaWNfZTltdS1fSF93cVptMzVTMVBPRGpYaERHQnQ2OXpiMDk?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 21:20:10 GMT",
-      "source": "Tech Xplore",
-      "company": "Other",
+      "title": "CATL unveils seven solid-state battery patents targeting key cell design problems - CarNewsChina.com",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOUxwUERhZ1ExRGZQeUp1LXBNcXdkV0hzUzJWQl9aQnNWdjVyMGRPSkFtd2RRRnUxYWU0ZWkzWnVsV2RkTDBQc2pEaTk1VUR5eDNiSDlRZUw5NHJaZEZaeHFkQlA2WGNuNWRGMkdUNzhNX1o5QmNZR0F5QWNOOGtmcW5kN2Z6eS0tYlBPdTZvN2Z5ZXp1dk9tQ2psNjF5SE9JX05fR0ZqNzBQWDJGTk9FRzAzV2lMN1VtaVE?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 11:02:00 GMT",
+      "source": "CarNewsChina.com",
+      "company": "CATL",
       "tech": "전고체",
       "score": 2
     },
     {
-      "title": "Hyundai Motor Selects Mplus to Replace Key Solid-State Battery Equipment - THE ELEC, Korea Electronics Industry Media",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01WnpJVUU2QUtmSVM5WllyYW1od1FHdGw3TENXRC12YkIyVVZnMzRUTXB1V2hfcVpwamhCZjdDOV9JM3ZLb09MaGFabkhHVkxFdmozZ0p3R3NaMHBMWkFYWDRrYVoyMlk?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 22:48:42 GMT",
-      "source": "THE ELEC, Korea Electronics Industry Media",
-      "company": "Hyundai",
+      "title": "BYD registers new patent for solid-state battery, aims to begin pilot production by 2027 - TechPana",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcU5wRVFOTHlNZDNaOEg2SHJqc05PcVQ5VEVXM0RqOGVKclBjempVUXJmMlM2ZnRsT0lEczJNYVhzX0RKbmtJM0hiaURDVVBLYTVnQjZac2JTRVdHUXk0bUhIRW5wSF8ybTl0Q2hXa3JiTjRkVVJDOXhPVUc4bVdFbTZSSQ?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 13:07:55 GMT",
+      "source": "TechPana",
+      "company": "BYD",
       "tech": "전고체",
       "score": 2
     },
     {
-      "title": "Solidion Wins US 12,785,088 Silane-Free Anode Patent - shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmF2UXpxRWh4YTFlT3RYMlJmelpkc1dERk5TazZVbi1NdDVkdmdsdC1jNG9Rb0g2MGpzaGNwaGpJUDg2SWFYZDFGVFZSaUJhaDNIWUNrRlhVaHVDNGNmQW9rdXhTRTFwSndieGJjQ1RBcC10MmRyR05qVEtja0NQSEZFOE1DQVR2?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 11:59:30 GMT",
-      "source": "shattered.io",
-      "company": "Startup",
-      "tech": "음극재",
-      "score": 2
-    },
-    {
-      "title": "Shoosmiths takes on Taylor Wessing Paris office in major IP expansion - Managing Intellectual Property",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVWl6eWVhN2JENlRjMlI2SjRPb2dKY3I1UWNCd0c5R0F5dzRHWGtzWFM2Q1EwOXpUTnBQUUlUQVV4czFZdi00SDdPNFVHQlowanliNzNZZnVRNnNnYS1ncFZETDFldTBrZUZ3dTV5UEN6TGxTaVdXcUFaWHJtS1pGUU00dEpSTWFBSVdfZGl6TW14cmQzb2xtS29zMTdIRHRVcm8zQzVzZ21GbjdHMUF0SUhRa1BraS1vVHozSEs2czQtWXd3dTNfeWg2NF96NEk?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 12:48:36 GMT",
-      "source": "Managing Intellectual Property",
-      "company": "Other",
-      "tech": "기타",
-      "score": 2
-    },
-    {
-      "title": "Humanoids emerge as first market for solid-state batteries - Aju Press",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HQUtvSnNQU3JmZmdsbW9jQkg2Q2pFRUQ2eTAyc1BWUFdsZkdWUFhLYzItVTRZVnlXTmJxa1RFdW1DQnVDcnJWTU9lbzVUUDc4OVA0TV9CN2VhMm8?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 04:36:25 GMT",
-      "source": "Aju Press",
-      "company": "Other",
-      "tech": "전고체",
-      "score": 1
-    },
-    {
-      "title": "DEEPX Wins Top Award in IP-R&D Excellence Program - THE ELEC, Korea Electronics Industry Media",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zOHRfeGJPcFBBdEUyMS1fWkRqVlVOal93THFlVjNFYkxuU2UyZ0JqT3M2QmpfY2JUVnpTVEZBUnVrY093OVVZZ1JyTWZuYmZhSDhZOGVHRmtlZE92WnRXV0ZMNjY0MVE?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 16:35:40 GMT",
-      "source": "THE ELEC, Korea Electronics Industry Media",
-      "company": "Other",
-      "tech": "기타",
-      "score": 1
-    },
-    {
-      "title": "CATL sues used-car dealer for over 100 million yuan, patent battle seen as jab at Sunwoda - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ueGFTdGZYeTJMLTgtWmJlOHloRlpXaUhsd3VyRnZMeFVmWDVfLUJSLXRqNGRaSDEtUTdOeGNTRGtwVHozOUJyUFYzcXo3RkRwamtaaFpqdjQzTU5oWE1hLTM1YzZwSFJxTTRuUzZ6eUtGaG9Kbmc?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 12:26:00 GMT",
+      "title": "ESS Battery Landscape Set to Flip: China Holds 80% of Sodium-Ion Patents, South Korea Just 3% - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tX1hLWmpESGFNN09VNDROemxQTENyR0pHS3JqaXdteEFXeTA0NE9GcVRrX0dLeWdaMy00a3RDbVZjblRaaWlBZkJvT2Q3TTcxNDg0X2lod0ljb2tMNzE2cDdZajFnSmd5c29PX0E2MmxKNGVobHc?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 05:56:00 GMT",
       "source": "BigGo Finance",
-      "company": "CATL",
+      "company": "Other",
+      "tech": "기타",
+      "score": 2
+    },
+    {
+      "title": "This American Battery Could Break China’s Grip On The EV Supply Chain - InsideEVs",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QR0QxdEpVUW5DdjBsLXQtT01jQWNNZWt2cF92eHR0cktWSGROOTVQU1VNNzRwY1M2cVhlWl9uM0tFR01COTdsRk5zbWJLSUVOZDdHWmphelJEM09pbDRmYWFGbTlOT1NPbVdOTFhscjV0Zk1lTDRxamNNeVU0dw?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 18:19:55 GMT",
+      "source": "InsideEVs",
+      "company": "Other",
       "tech": "기타",
       "score": 1
     },
     {
-      "title": "CATL Cuts Storage Cell Price for Double 12 as BofA Slashes Targets and Sunwoda Challenges Patents - ad-hoc-news.de",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZ2tjTGdkbHB5N3NnUU5rRUNjVmMxQ0c1bzJ4VXktNlFyd1N3QVBMVXBmWGt4emNrYVRKM0p5ZGRBSjlLTU8zR0RqT3QyM1h2YzJyejBxSS02NDNKRFRRM0FBMW1YMDk4SmUzcFc0bEZ5Rkc2d3p3YjNCZ2NZVjhrUXhlZU8wVENpMHFSSXY5cDNmRXpqZHdqSkk2eGRiUDlsRk9VZUk3anhTLXJQOU52aGs4UEppQXJEZVFTVEJnR0FjTTdaRkRXNXRVZFI0cnNDYU5iZFhOVUxqNmlrMXpEc2NrNk92cGdYV1l0bmNCVDViUnIyVU5PZlBsVnVZQQ?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 06:23:22 GMT",
-      "source": "ad-hoc-news.de",
-      "company": "CATL",
+      "title": "Gelion adds six lithium-sulfur patents - www.bestmag.co.uk",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85WURwRDFHdFdIVndrdno0NVlWeDNiNURSa3BydnZaSlhhOEhaVFA0VlJxZW05b2lnWlM2Nk9YbGs3eEJ1S2hXWnpKSGpWWGRvLUNQdHNGNnRZRUFXZ21qeG5YRUIyVW1MdlliWV9Vc2xYZVk?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 15:04:19 GMT",
+      "source": "www.bestmag.co.uk",
+      "company": "Other",
       "tech": "기타",
       "score": 1
     },
     {
-      "title": "Tesla Ends Two-Year Battery Battle With Its Equipment Supplier - TeslaNorth.com",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5CbHgtOTZzR3pRNGE2NENyU0ZfVGZqY1dzZW1Hc25Celhzb0laN08zUUdBU1dDQUk1UWc1MkpodUVabGt3QVF4d3luRlBhby1hVXJYMkZISHE3QWV3eWpsZmdFYWlqOUh2ejdqSUJUTkZNODM1aFYwVWEyZ1E?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 16:06:51 GMT",
-      "source": "TeslaNorth.com",
-      "company": "Tesla",
+      "title": "Gelion secures battery technology patents - Proactive financial news",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdlREMkE4M0NTYTdzVHlEV1dRaWhDUE1ZT1MzV0pBWXlkSG9sdkdkRWNKaHkyeUk3RnFOSVNqMjdzV3Rpa2tKRm1PVlBvR01IV2hNRW1zODF0d1A3d0lmU0xGM1ZWcFBEbWxMYXBTVFN3OWJIdjZoSG9uQ290REVhT053eVZPSm5BbElZMGdYRnNNZ1NrRjFNY1hHRE5xemZlUlk5bVlWYnVTcmtfUkQ2eldR?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 07:33:00 GMT",
+      "source": "Proactive financial news",
+      "company": "Other",
+      "tech": "기타",
+      "score": 1
+    },
+    {
+      "title": "BMW Outlines Cell-to-Pack Gen6 EV Battery Manufacturing Process - Thomasnet",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRmpTeXQxY1BSaFpGbDZvM0I4d1RLdk1ybDBzX0g4Vk5wei1UZi1SZTd0UHFIQlh2VGM0c2d3aTYxYWlPRHZYVnBvalZpVG1UTEpRS2VQZUFsR0djUDZweXN2OE1ROTR4WFo3TDVNYzR2Mk4wbDFyUnJrMXIxMzdqSnl2LV82bWVSUk9jMXYzUjBHcEhrOHFNTE1vVmtyQ3o0?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 20:53:56 GMT",
+      "source": "Thomasnet",
+      "company": "BMW",
+      "tech": "셀 구조",
+      "score": 1
+    },
+    {
+      "title": "BMW Reveals Details of Its Gen6 EV Battery - Electric Cars Report",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOazFHeXdTNFJFVWU3dkp5NkJMTjhiNm5PUmo0MnZDVTZFTzFwcVROYVlSY2Q0MXNOd09VUXduZ3ZvRUhzRkc3bEFqM19vMXhzc0JOZ0xIUHlFU0Y5Vmw4a3NDaWpHQVg5UHV3anppZHJ3aVNCUXFGZWxYM1JxemNNN01yNFpSakxrcUFiME9PQ2RGd284enc?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 08:31:59 GMT",
+      "source": "Electric Cars Report",
+      "company": "BMW",
+      "tech": "기타",
+      "score": 1
+    },
+    {
+      "title": "How South Korean Battery Manufacturers Slipped into the Global Second Tier: Key Reasons & Industry Shift Analysis - 36Kr",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MUUpMSzRMR2hrdUloMGVfXzRIOF8yclgwNEY0VF90RHhfRzY4LWFRdncxc2dwOGp5ZnNPbGtuUnFKQk1QSUZodTZTelVxd0tleDlB?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 01:40:41 GMT",
+      "source": "36Kr",
+      "company": "Other",
+      "tech": "기타",
+      "score": 1
+    },
+    {
+      "title": "South Korea leads world in satellite electro-optical payload patents - 헤럴드경제",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5USFdfMi14dUJvZThvNjZTbmUwUHlMc3ZtMXRsWFBQZGwweUJJWVdtdGxORVNoZnlfekQ5MWNYTXJCVXlTX3A5dWNhTno2ODFMVnZ3cUtlRQ?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 00:35:07 GMT",
+      "source": "헤럴드경제",
+      "company": "Other",
+      "tech": "기타",
+      "score": 1
+    },
+    {
+      "title": "Year in review: AI patent licensing takes shape as battery and solar disputes intensify - IAM Patent",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX29mTk5SS0RMRmtHM2EyYzVrRXFDTDlCZTA4Vnpuc1c2aFVxN19DWVdfNVFZNVZ4d1Awb1V3OUdKMm1UUXIxQW1LdkM2blJzakFBUmdfNXNZWlpGNkV6aTFqWS1tZmtaaTVSUDRGLXZiWlFSNy0xYTNqdlp1by1tNTg3bkthYjFUSlN4SHV4ZTFUanN1cXhmLU12UHQ5bjMyV3RNd05WaWUtWWQwTXN6RnctZ2kzdHhF?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 09:34:52 GMT",
+      "source": "IAM Patent",
+      "company": "Other",
+      "tech": "기타",
+      "score": 1
+    },
+    {
+      "title": "SK Nexilis wins European patent case against Solus after US jury verdict - Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOb3NhYUhrSlFRR2xXQVlJMDBxSjVFZ0xjODJ2N2ZFOTd3NXVuSFVWd3dsRkptX21wZlBvUG0xQVlGc0kwRUhsZGJpV1dRNlJ1bUFpeWFGci1reWZ4RFVaRTNfUmZWOFZFM0NpSnlTUVVRN1ZCX1dNX1V0bVFLNWxWMlhn0gGWAUFVX3lxTE80WHBmRmtJaUJCYkUxLTFqVUF1VXZpaEhfc2hGbEdoYUxodEVobW9HZUxWeUgtcDVsZ25KLVFnNTVHal9QS2twdFJZVWZ0S3hUSjdXZ0x4Z0ltUTByenJTUjIxLWFTS3l4ZDNvSm1mNktNOTJGQkw2UzZfc2hvRWlnckFHbVlUbWMxbkdXZlBTOTRfOGRKZw?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 04:03:00 GMT",
+      "source": "Chosunbiz",
+      "company": "Other",
+      "tech": "기타",
+      "score": 1
+    },
+    {
+      "title": "SK Nexilis Wins First-Instance Ruling in European Copper Foil Patent Suit; Solus Advanced Materials Vows to Appeal - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90MnhXSGdGQXpqTDBiQlJJeGN4eFZzS2F0U0tnTjVSajZ4WWtwaExOLVlXQm04QnlOVFNuUDVJNWlIdk9EV1JGQ1BkZFZxM3dIUnd4LVQxWG1JZWhhTGVqMzJSQmJEUkV4N3NLWjlIZTc5NjYyaUE?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 04:05:00 GMT",
+      "source": "BigGo Finance",
+      "company": "Other",
       "tech": "기타",
       "score": 1
     }
