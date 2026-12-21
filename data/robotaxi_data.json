@@ -1,12 +1,40 @@
 {
-  "syncedAt": "2026-12-21T00:08:14.451Z",
+  "syncedAt": "2026-12-21T23:09:02.072Z",
   "metrics": {
+    "austin_unsupervised": {
+      "key": "austin_unsupervised",
+      "value": 881,
+      "unit": "대",
+      "date": "2026-12-22",
+      "note": "현재 서비스 중 · 직전 12/21 878대 · robotaxitracker.com 12/22"
+    },
+    "dallas_unsupervised": {
+      "key": "dallas_unsupervised",
+      "value": 374,
+      "unit": "대",
+      "date": "2026-12-22",
+      "note": "현재 서비스 중 · 직전 12/21 372대 · robotaxitracker.com 12/22"
+    },
+    "daily_miles": {
+      "key": "daily_miles",
+      "value": 45.2,
+      "unit": "M",
+      "date": "2026-12-22",
+      "note": "마일/일 (공식 카운터 증가 속도 실측 524/초, 20초 표본, 12/22) · 직전 45.3M"
+    },
+    "total_unsupervised": {
+      "key": "total_unsupervised",
+      "value": 1861,
+      "unit": "대",
+      "date": "2026-12-22",
+      "note": "현재 서비스 중 무감독(전 8개 도시, 트래커 'In service · unsupervised') · 도로 목격 1,379 + DMV 등록만 482 · Model Y 796 + Cybercab 1,065 · 30일 +423 · 직전 12/21 1,856대 · robotaxitracker.com 12/22"
+    },
     "cum_miles": {
       "key": "cum_miles",
-      "value": 19.19,
+      "value": 19.23,
       "unit": "B",
-      "date": "2026-12-21",
-      "note": "공식 tesla.com/fsd/safety 직접 확인 (12/21) · 19,185,614,506마일 · 도심 7.65B · 직전 12/16 18.96B"
+      "date": "2026-12-22",
+      "note": "공식 tesla.com/fsd/safety 직접 확인 (12/22) · 19,229,003,247마일 · 도심 7.67B · 직전 12/21 19.19B"
     },
     "orlando_unsupervised": {
       "key": "orlando_unsupervised",
@@ -21,27 +49,6 @@
       "unit": "대",
       "date": "2026-12-21",
       "note": "현재 서비스 중 · 직전 12/19 264대 · robotaxitracker.com 12/21"
-    },
-    "dallas_unsupervised": {
-      "key": "dallas_unsupervised",
-      "value": 372,
-      "unit": "대",
-      "date": "2026-12-21",
-      "note": "현재 서비스 중 · 직전 12/20 376대 · robotaxitracker.com 12/21"
-    },
-    "austin_unsupervised": {
-      "key": "austin_unsupervised",
-      "value": 878,
-      "unit": "대",
-      "date": "2026-12-21",
-      "note": "현재 서비스 중 · 직전 12/19 882대 · robotaxitracker.com 12/21"
-    },
-    "total_unsupervised": {
-      "key": "total_unsupervised",
-      "value": 1856,
-      "unit": "대",
-      "date": "2026-12-21",
-      "note": "현재 서비스 중 무감독(전 8개 도시, 트래커 'In service · unsupervised') · 도로 목격 1,369 + DMV 등록만 487 · Model Y 796 + Cybercab 1,060 · 30일 +429 · 직전 12/20 1,854대 · robotaxitracker.com 12/21"
     },
     "houston_unsupervised": {
       "key": "houston_unsupervised",
@@ -84,13 +91,6 @@
       "unit": "대",
       "date": "2026-12-17",
       "note": "현재 서비스 중 · 직전 12/5 28대 · robotaxitracker.com 12/17"
-    },
-    "daily_miles": {
-      "key": "daily_miles",
-      "value": 45.3,
-      "unit": "M",
-      "date": "2026-12-16",
-      "note": "마일/일 (공식 카운터 증가 속도 실측 525/초, 20초 표본, 12/16) · 직전 46.1M"
     },
     "fort_worth_unsupervised": {
       "key": "fort_worth_unsupervised",
@@ -150,6 +150,206 @@
     }
   },
   "history": {
+    "austin_unsupervised": [
+      {
+        "date": "2026-05-13",
+        "value": 27
+      },
+      {
+        "date": "2026-06-08",
+        "value": 28
+      },
+      {
+        "date": "2026-07-20",
+        "value": 28
+      },
+      {
+        "date": "2026-09-04",
+        "value": 119
+      },
+      {
+        "date": "2026-09-20",
+        "value": 198
+      },
+      {
+        "date": "2026-10-22",
+        "value": 367
+      },
+      {
+        "date": "2026-12-05",
+        "value": 810
+      },
+      {
+        "date": "2026-12-15",
+        "value": 866
+      },
+      {
+        "date": "2026-12-16",
+        "value": 868
+      },
+      {
+        "date": "2026-12-17",
+        "value": 871
+      },
+      {
+        "date": "2026-12-18",
+        "value": 878
+      },
+      {
+        "date": "2026-12-19",
+        "value": 882
+      },
+      {
+        "date": "2026-12-21",
+        "value": 878
+      },
+      {
+        "date": "2026-12-22",
+        "value": 881
+      }
+    ],
+    "dallas_unsupervised": [
+      {
+        "date": "2026-05-13",
+        "value": 5
+      },
+      {
+        "date": "2026-07-20",
+        "value": 5
+      },
+      {
+        "date": "2026-09-04",
+        "value": 39
+      },
+      {
+        "date": "2026-09-20",
+        "value": 51
+      },
+      {
+        "date": "2026-10-22",
+        "value": 72
+      },
+      {
+        "date": "2026-12-05",
+        "value": 261
+      },
+      {
+        "date": "2026-12-15",
+        "value": 273
+      },
+      {
+        "date": "2026-12-16",
+        "value": 277
+      },
+      {
+        "date": "2026-12-17",
+        "value": 373
+      },
+      {
+        "date": "2026-12-18",
+        "value": 375
+      },
+      {
+        "date": "2026-12-20",
+        "value": 376
+      },
+      {
+        "date": "2026-12-21",
+        "value": 372
+      },
+      {
+        "date": "2026-12-22",
+        "value": 374
+      }
+    ],
+    "daily_miles": [
+      {
+        "date": "2026-05-13",
+        "value": 29
+      },
+      {
+        "date": "2026-09-20",
+        "value": 34.9
+      },
+      {
+        "date": "2026-10-22",
+        "value": 34.9
+      },
+      {
+        "date": "2026-12-05",
+        "value": 46.1
+      },
+      {
+        "date": "2026-12-16",
+        "value": 45.3
+      },
+      {
+        "date": "2026-12-22",
+        "value": 45.2
+      }
+    ],
+    "total_unsupervised": [
+      {
+        "date": "2026-05-13",
+        "value": 39
+      },
+      {
+        "date": "2026-06-08",
+        "value": 39
+      },
+      {
+        "date": "2026-07-20",
+        "value": 39
+      },
+      {
+        "date": "2026-09-04",
+        "value": 214
+      },
+      {
+        "date": "2026-09-20",
+        "value": 309
+      },
+      {
+        "date": "2026-10-22",
+        "value": 511
+      },
+      {
+        "date": "2026-12-05",
+        "value": 1412
+      },
+      {
+        "date": "2026-12-15",
+        "value": 1709
+      },
+      {
+        "date": "2026-12-16",
+        "value": 1719
+      },
+      {
+        "date": "2026-12-17",
+        "value": 1821
+      },
+      {
+        "date": "2026-12-18",
+        "value": 1833
+      },
+      {
+        "date": "2026-12-19",
+        "value": 1853
+      },
+      {
+        "date": "2026-12-20",
+        "value": 1854
+      },
+      {
+        "date": "2026-12-21",
+        "value": 1856
+      },
+      {
+        "date": "2026-12-22",
+        "value": 1861
+      }
+    ],
     "cum_miles": [
       {
         "date": "2026-05-04",
@@ -190,6 +390,10 @@
       {
         "date": "2026-12-21",
         "value": 19.19
+      },
+      {
+        "date": "2026-12-22",
+        "value": 19.23
       }
     ],
     "orlando_unsupervised": [
@@ -262,168 +466,6 @@
       {
         "date": "2026-12-21",
         "value": 275
-      }
-    ],
-    "dallas_unsupervised": [
-      {
-        "date": "2026-05-13",
-        "value": 5
-      },
-      {
-        "date": "2026-07-20",
-        "value": 5
-      },
-      {
-        "date": "2026-09-04",
-        "value": 39
-      },
-      {
-        "date": "2026-09-20",
-        "value": 51
-      },
-      {
-        "date": "2026-10-22",
-        "value": 72
-      },
-      {
-        "date": "2026-12-05",
-        "value": 261
-      },
-      {
-        "date": "2026-12-15",
-        "value": 273
-      },
-      {
-        "date": "2026-12-16",
-        "value": 277
-      },
-      {
-        "date": "2026-12-17",
-        "value": 373
-      },
-      {
-        "date": "2026-12-18",
-        "value": 375
-      },
-      {
-        "date": "2026-12-20",
-        "value": 376
-      },
-      {
-        "date": "2026-12-21",
-        "value": 372
-      }
-    ],
-    "austin_unsupervised": [
-      {
-        "date": "2026-05-13",
-        "value": 27
-      },
-      {
-        "date": "2026-06-08",
-        "value": 28
-      },
-      {
-        "date": "2026-07-20",
-        "value": 28
-      },
-      {
-        "date": "2026-09-04",
-        "value": 119
-      },
-      {
-        "date": "2026-09-20",
-        "value": 198
-      },
-      {
-        "date": "2026-10-22",
-        "value": 367
-      },
-      {
-        "date": "2026-12-05",
-        "value": 810
-      },
-      {
-        "date": "2026-12-15",
-        "value": 866
-      },
-      {
-        "date": "2026-12-16",
-        "value": 868
-      },
-      {
-        "date": "2026-12-17",
-        "value": 871
-      },
-      {
-        "date": "2026-12-18",
-        "value": 878
-      },
-      {
-        "date": "2026-12-19",
-        "value": 882
-      },
-      {
-        "date": "2026-12-21",
-        "value": 878
-      }
-    ],
-    "total_unsupervised": [
-      {
-        "date": "2026-05-13",
-        "value": 39
-      },
-      {
-        "date": "2026-06-08",
-        "value": 39
-      },
-      {
-        "date": "2026-07-20",
-        "value": 39
-      },
-      {
-        "date": "2026-09-04",
-        "value": 214
-      },
-      {
-        "date": "2026-09-20",
-        "value": 309
-      },
-      {
-        "date": "2026-10-22",
-        "value": 511
-      },
-      {
-        "date": "2026-12-05",
-        "value": 1412
-      },
-      {
-        "date": "2026-12-15",
-        "value": 1709
-      },
-      {
-        "date": "2026-12-16",
-        "value": 1719
-      },
-      {
-        "date": "2026-12-17",
-        "value": 1821
-      },
-      {
-        "date": "2026-12-18",
-        "value": 1833
-      },
-      {
-        "date": "2026-12-19",
-        "value": 1853
-      },
-      {
-        "date": "2026-12-20",
-        "value": 1854
-      },
-      {
-        "date": "2026-12-21",
-        "value": 1856
       }
     ],
     "houston_unsupervised": [
@@ -572,28 +614,6 @@
       {
         "date": "2026-12-17",
         "value": 29
-      }
-    ],
-    "daily_miles": [
-      {
-        "date": "2026-05-13",
-        "value": 29
-      },
-      {
-        "date": "2026-09-20",
-        "value": 34.9
-      },
-      {
-        "date": "2026-10-22",
-        "value": 34.9
-      },
-      {
-        "date": "2026-12-05",
-        "value": 46.1
-      },
-      {
-        "date": "2026-12-16",
-        "value": 45.3
       }
     ],
     "fort_worth_unsupervised": [
