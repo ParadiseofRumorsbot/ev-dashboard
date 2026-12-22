@@ -264,7 +264,7 @@
 </div>
 <div style="background:var(--bg-soft);padding:12px;border-radius:8px;border-left:3px solid #ffd93d">
 <div style="display:flex;justify-content:space-between;margin-bottom:4px"><strong style="color:var(--ink)">Dallas, TX</strong><span style="color:#ffd93d;font-size:11px">RAMP</span></div>
-<div style="color:var(--ink-2);font-size:12px">Day 1 (26.4.18): 1대 → 현재 261대 Unsupervised(12/5) · Supervised 단계 생략 · 24시간 운행</div>
+<div style="color:var(--ink-2);font-size:12px">Day 1 (26.4.18): 1대 → 현재 <span id="m-dallas">261대 Unsupervised(12/5)</span> · Supervised 단계 생략 · 24시간 운행</div>
 </div>
 <div style="background:var(--bg-soft);padding:12px;border-radius:8px;border-left:3px solid #ff6b6b">
 <div style="display:flex;justify-content:space-between;margin-bottom:4px"><strong style="color:var(--ink)">Houston, TX</strong><span style="color:#ff6b6b;font-size:11px">RAMP</span></div>
@@ -434,6 +434,10 @@
     if (m.austin_unsupervised) {
       document.getElementById('m-austin').textContent = m.austin_unsupervised.value + '대';
       if (m.austin_unsupervised.note) document.getElementById('m-austin-note').textContent = m.austin_unsupervised.note;
+    }
+    if (m.dallas_unsupervised) {
+      var dd = m.dallas_unsupervised.date.split('-');
+      document.getElementById('m-dallas').textContent = m.dallas_unsupervised.value + '대 Unsupervised(' + (+dd[1]) + '/' + (+dd[2]) + ')';
     }
     if (m.total_unsupervised) {
       document.getElementById('m-total-unsup').textContent = m.total_unsupervised.value + '대';
