@@ -1,6 +1,20 @@
 {
-  "syncedAt": "2026-12-21T23:09:02.072Z",
+  "syncedAt": "2026-12-22T02:25:39.768Z",
   "metrics": {
+    "tampa_unsupervised": {
+      "key": "tampa_unsupervised",
+      "value": 28,
+      "unit": "대",
+      "date": "2026-12-22",
+      "note": "현재 서비스 중 · 직전 12/17 29대 · robotaxitracker.com 12/22"
+    },
+    "miami_unsupervised": {
+      "key": "miami_unsupervised",
+      "value": 277,
+      "unit": "대",
+      "date": "2026-12-22",
+      "note": "현재 서비스 중 · 직전 12/21 275대 · robotaxitracker.com 12/22"
+    },
     "austin_unsupervised": {
       "key": "austin_unsupervised",
       "value": 881,
@@ -43,13 +57,6 @@
       "date": "2026-12-21",
       "note": "현재 서비스 중 · 직전 12/19 11대 · robotaxitracker.com 12/21"
     },
-    "miami_unsupervised": {
-      "key": "miami_unsupervised",
-      "value": 275,
-      "unit": "대",
-      "date": "2026-12-21",
-      "note": "현재 서비스 중 · 직전 12/19 264대 · robotaxitracker.com 12/21"
-    },
     "houston_unsupervised": {
       "key": "houston_unsupervised",
       "value": 163,
@@ -84,13 +91,6 @@
       "unit": "대",
       "date": "2026-12-18",
       "note": "현재 서비스 중 · 직전 12/15 65대 · robotaxitracker.com 12/18"
-    },
-    "tampa_unsupervised": {
-      "key": "tampa_unsupervised",
-      "value": 29,
-      "unit": "대",
-      "date": "2026-12-17",
-      "note": "현재 서비스 중 · 직전 12/5 28대 · robotaxitracker.com 12/17"
     },
     "fort_worth_unsupervised": {
       "key": "fort_worth_unsupervised",
@@ -150,6 +150,74 @@
     }
   },
   "history": {
+    "tampa_unsupervised": [
+      {
+        "date": "2026-09-04",
+        "value": 11
+      },
+      {
+        "date": "2026-09-20",
+        "value": 14
+      },
+      {
+        "date": "2026-10-22",
+        "value": 22
+      },
+      {
+        "date": "2026-12-05",
+        "value": 28
+      },
+      {
+        "date": "2026-12-17",
+        "value": 29
+      },
+      {
+        "date": "2026-12-22",
+        "value": 28
+      }
+    ],
+    "miami_unsupervised": [
+      {
+        "date": "2026-09-04",
+        "value": 3
+      },
+      {
+        "date": "2026-09-20",
+        "value": 4
+      },
+      {
+        "date": "2026-10-22",
+        "value": 5
+      },
+      {
+        "date": "2026-12-05",
+        "value": 19
+      },
+      {
+        "date": "2026-12-15",
+        "value": 241
+      },
+      {
+        "date": "2026-12-16",
+        "value": 246
+      },
+      {
+        "date": "2026-12-18",
+        "value": 248
+      },
+      {
+        "date": "2026-12-19",
+        "value": 264
+      },
+      {
+        "date": "2026-12-21",
+        "value": 275
+      },
+      {
+        "date": "2026-12-22",
+        "value": 277
+      }
+    ],
     "austin_unsupervised": [
       {
         "date": "2026-05-13",
@@ -430,44 +498,6 @@
         "value": 10
       }
     ],
-    "miami_unsupervised": [
-      {
-        "date": "2026-09-04",
-        "value": 3
-      },
-      {
-        "date": "2026-09-20",
-        "value": 4
-      },
-      {
-        "date": "2026-10-22",
-        "value": 5
-      },
-      {
-        "date": "2026-12-05",
-        "value": 19
-      },
-      {
-        "date": "2026-12-15",
-        "value": 241
-      },
-      {
-        "date": "2026-12-16",
-        "value": 246
-      },
-      {
-        "date": "2026-12-18",
-        "value": 248
-      },
-      {
-        "date": "2026-12-19",
-        "value": 264
-      },
-      {
-        "date": "2026-12-21",
-        "value": 275
-      }
-    ],
     "houston_unsupervised": [
       {
         "date": "2026-05-13",
@@ -592,28 +622,6 @@
       {
         "date": "2026-12-18",
         "value": 66
-      }
-    ],
-    "tampa_unsupervised": [
-      {
-        "date": "2026-09-04",
-        "value": 11
-      },
-      {
-        "date": "2026-09-20",
-        "value": 14
-      },
-      {
-        "date": "2026-10-22",
-        "value": 22
-      },
-      {
-        "date": "2026-12-05",
-        "value": 28
-      },
-      {
-        "date": "2026-12-17",
-        "value": 29
       }
     ],
     "fort_worth_unsupervised": [
